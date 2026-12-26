@@ -8,21 +8,22 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # Einars Sprugis <einars8@gmail.com>, 2009, 2010, 2011, 2012, 2013.
 # SPDX-FileCopyrightText: 2025-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kalzium\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:52+0000\n"
-"PO-Revision-Date: 2026-11-11 14:37+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.2\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -70,8 +71,8 @@ msgid ""
 "Form of a substance; dependant on form stability and whether it takes up a "
 "definite volume: solid, liquid or gaseous."
 msgstr ""
-"Substances forma, kas ir atkarīga no formas stabilitātes un tā, vai tā ieņem "
-"noteiktu tilpumu: cieta viela, šķidrums vai gāzveida."
+"Vielas forma, kas atkarīga no formas stabilitātes un no tā, vai tā ieņem "
+"noteiktu tilpumu: cieta, šķidra vai gāzveida."
 
 #: data/knowledge.xml:8
 #, kde-format
@@ -121,7 +122,7 @@ msgid ""
 msgstr ""
 "Šķīduma (homogēns maisījums) sadalīšana pa tā komponentēm, to iztvaicējot un "
 "pēc tam kondensējot. Frakcionētajā destilēšanā process tiek atkārtots "
-"vairākas reizes."
+"vairākas reizes kolonnā."
 
 #: data/knowledge.xml:24
 #, kde-format
@@ -131,9 +132,8 @@ msgid ""
 "nucleus of positive protons, neutral neutrons, and a shell of electrons."
 msgstr ""
 "Viela, kas nevar tikt sadalīta vienkāršākās vielās. Ķīmiskie elementi ir "
-"materiālu pamats. Elementi sastāv no atomiem, kas savukārt sastāv no "
-"nukleīdiem — pozitīvajiem protoniem, neitrālajiem neitroniem un elektronu "
-"apvalka."
+"materiālu pamats. Elementi sastāv no atomiem, kas savukārt sastāv no kodola, "
+"kurā ir pozitīvi protoni un neitrāli neitroni, un elektronu apvalka."
 
 #: data/knowledge.xml:27
 #, kde-format
@@ -171,8 +171,8 @@ msgid ""
 "Separation of a solid matter from a liquid matter or gaseous matter with a "
 "filter (porous separation wall)."
 msgstr ""
-"Cietvielas atdalīšana no šķidras vai gāzveida vielas, tiek veikta ar filtru "
-"(porainu atdalīšanas sienu)."
+"Cietas vielas atdalīšana no šķidras vai gāzveida vielas ar filtru (porainu "
+"atdalīšanas sienu)."
 
 #: data/knowledge.xml:43
 #, kde-format
@@ -181,9 +181,9 @@ msgid ""
 "[i]Homogeneous mixes[/i] have a coherent look, [i]heterogeneous mixes[/i] "
 "consist of multiple phases."
 msgstr ""
-"Vielas, kas sastāv no dažādām vielām, sajauktas nenoteiktās attiecībās. [i] "
-"Viendabīgi maisījumi[/i] izskatās viendabīgi, [i]neviendabīgi maisījumi[/i] "
-"sastāv no vairākām fāzēm."
+"Viela, kas sastāv no dažādām vielām, sajauktām nenoteiktās attiecībās. "
+"[i]Viendabīgi maisījumi[/i] izskatās vienveidīgi, [i]neviendabīgi maisījumi[/"
+"i] sastāv no vairākām fāzēm."
 
 #: data/knowledge.xml:46
 #, kde-format
@@ -198,7 +198,7 @@ msgstr "Sastāv no nejaušām un sistemātiskām kļūdām."
 #: data/knowledge.xml:50
 #, kde-format
 msgid "Law of Conservation of Mass"
-msgstr "Masas nezūdamības likums."
+msgstr "Masas nezūdamības likums"
 
 #: data/knowledge.xml:51
 #, kde-format
@@ -213,7 +213,7 @@ msgstr ""
 #: data/knowledge.xml:54
 #, kde-format
 msgid "Law of multiple proportions"
-msgstr "Daudzkārtējās proporcijas likums"
+msgstr "Daudzkārtējo attiecību likums"
 
 #: data/knowledge.xml:55
 #, kde-format
@@ -236,8 +236,8 @@ msgid ""
 "Separation of solid, crystalline matter from a solution, or the liquid or "
 "gaseous phases."
 msgstr ""
-"Cietas, kristāliskas vielas atdalīšana no šķīduma, šķidruma, vai gāzveida "
-"fāzes."
+"Cietas, kristāliskas vielas atdalīšana no šķīduma vai no šķidras vai "
+"gāzveida fāzes."
 
 #: data/knowledge.xml:62
 #, kde-format
@@ -247,7 +247,7 @@ msgstr "Šķīdums"
 #: data/knowledge.xml:63
 #, kde-format
 msgid "Homogeneous mix of multiple pure materials"
-msgstr "Viendabīgs maisījums no vairākām tīrām vielām."
+msgstr "Viendabīgs vairāku tīru vielu maisījums"
 
 #. i18n("Name"), ChemicalDataObject::name));
 #. i18n: ectx: property (text), item, widget (KComboBox, initAmtType)
@@ -264,7 +264,7 @@ msgstr "Masa"
 #: data/knowledge.xml:67
 #, kde-format
 msgid "Measurement of an amount of matter."
-msgstr "Vielas dauzuma mērīšana."
+msgstr "Vielas daudzuma mērs."
 
 #: data/knowledge.xml:70
 #, kde-format
@@ -341,7 +341,7 @@ msgstr "Standarta novirze"
 #: data/knowledge.xml:95
 #, kde-format
 msgid "An amount with which the precision of a measurement can be estimated."
-msgstr "Daudzums, ar kādu var novērtēt lieluma precizitāti."
+msgstr "Lielums, ar ko var novērtēt mērījuma precizitāti."
 
 #: data/knowledge.xml:98
 #, kde-format
@@ -361,7 +361,7 @@ msgstr "Sakausējumi"
 #: data/knowledge.xml:103
 #, kde-format
 msgid "Pure matter consisting of multiple elements in a set ratio."
-msgstr "Tīra vielas, kas sastāv no vairākiem elementiem noteiktā attiecībā."
+msgstr "Tīra viela, kas sastāv no vairākiem elementiem noteiktā attiecībā."
 
 #: data/knowledge.xml:106
 #, kde-format
@@ -374,8 +374,8 @@ msgid ""
 "Rays consisting of alpha particles, consisting of two protons and two "
 "neutrons that are emitted from the Atoms of certain radioactive elements."
 msgstr ""
-"Stari, kas sastāv no alfa daļiņām, kas savukārt sastāv no diviem protoniem "
-"un diviem neitroniem — izstarotiem no noteiktu radioaktīvu elementu atomiem."
+"Stari, kas sastāv no alfa daļiņām (diviem protoniem un diviem neitroniem), "
+"ko izstaro noteiktu radioaktīvu elementu atomi."
 
 #: data/knowledge.xml:110 data/knowledge.xml:123 data/knowledge.xml:130
 #: data/knowledge.xml:138 data/knowledge.xml:215 data/knowledge.xml:222
@@ -437,9 +437,8 @@ msgid ""
 "elements that consist of different isotopes the mid-range mass of the "
 "isotope mix is given."
 msgstr ""
-"Atoma masa, tiek atrasta pēc skalas, kurā oglekļa atoma masa ir 12u. "
-"Elementos, kas sastāv no dažādiem izotopiem, tiek dota izotopu maisījuma "
-"vidējā masa."
+"Atoma masa skalā, kurā oglekļa atoma masa ir 12 u. Elementiem, kas sastāv no "
+"dažādiem izotopiem, norāda izotopu maisījuma vidējo masu."
 
 #: data/knowledge.xml:135 data/knowledge.xml:145 data/knowledge.xml:152
 #: data/knowledge.xml:159 data/knowledge.xml:166 data/knowledge.xml:173
@@ -475,11 +474,10 @@ msgid ""
 "rotation of an extended object, spin is not associated with any rotating "
 "internal masses, but is intrinsic to the particle itself."
 msgstr ""
-"Spins ir iekšējais leņķiskais moments, kas ir saistīts ar mikroskopiskajām "
-"daļiņām. Tas ir kvantu mehānikas fenomens, kam nav līdzīga klasiskajā "
-"mehānikā, kur klasiskais leņķiskais moments rodas izklaidu objekta rotācijas "
-"rezultātā. Spins nav saistīts ar iekšējās masas rotāciju, bet ir raksturīgs "
-"pašai daļiņai."
+"Spins ir mikroskopisko daļiņu iekšējais impulsa moments. Tā ir tīri kvantu "
+"mehānikas parādība, kurai nav analoga klasiskajā mehānikā. Klasiskais "
+"impulsa moments rodas, rotējot izplestam ķermenim, bet spins nav saistīts ar "
+"iekšēju masu rotāciju — tas ir pašas daļiņas īpašība."
 
 #: data/knowledge.xml:149 src/detailinfodlg.cpp:312
 #, kde-format
@@ -494,16 +492,15 @@ msgid ""
 "measured in units of the nuclear magneton µ[sub]n[/sub]=(5.0507866 ± "
 "0.0000017) 10[sup]-27[/sup] JT[sup]-1[/sup]"
 msgstr ""
-"Objekta magnētiskais moments ir vektoriāls fizikāls lielums, kas raksturo "
-"magnētisku vielu magnetizācijas pakāpi. Magnētisko momentu rada atsevišķu "
-"atomu un molekulu magnētisko momentu orientācija. Tas tiek mērīts nuklāro "
-"magnetonu vienībās µ[sub]n[/sub]=(5,0507866 ± 0,0000017) 10[sup]−27[/sup] "
-"JT[sup]−1[/sup]"
+"Objekta magnētiskais moments ir vektors, kas saista griezes momentu, ar kādu "
+"magnētiskais lauks orientē objektu, ar paša lauka vektoru. To mēra "
+"kodolmagnetona vienībās µ[sub]n[/sub]=(5,0507866 ± 0,0000017) 10[sup]−27[/"
+"sup] JT[sup]−1[/sup]"
 
 #: data/knowledge.xml:156
 #, kde-format
 msgid "Decay Mode"
-msgstr "Sabrukšnas veids"
+msgstr "Sabrukšanas veids"
 
 #: data/knowledge.xml:157
 #, kde-format
@@ -516,11 +513,11 @@ msgid ""
 "[br] Typically one decay mode predominates for a particular nuclide."
 msgstr ""
 "Sabrukšanas veids apraksta veidu, kādā daļiņa sabrūk. Radioaktīvās "
-"sabrukšanas (nuklīdu sabrukšanas) veidi ir:[br] -> alfa sabrukšana (Hēlija-4 "
-"nuklīdu emisija).[br] -> ß[sup]−[/sup] sabrukšana (elektrona emisija)[br] -> "
-"ß[sup]+[/sup] sabrukšana (positrona emisija) [br] -> elektrona iegūšana [br] "
-"-> protonu emisija [br] -> spontāna šķelšana [br] Parasti noteiktam nuklīdam "
-"dominants ir viens konkrēts sabrukšanas veids."
+"sabrukšanas (nuklīdu sabrukšanas) veidi ir:[br] -> alfa sabrukšana (hēlija-4 "
+"kodola emisija).[br] -> ß[sup]−[/sup] sabrukšana (elektrona emisija)[br] -> "
+"ß[sup]+[/sup] sabrukšana (pozitrona emisija) [br] -> elektronu satveršana "
+"(EC) [br] -> protonu emisija [br] -> spontāna šķelšana [br] Parasti "
+"noteiktam nuklīdam dominants ir viens konkrēts sabrukšanas veids."
 
 #: data/knowledge.xml:163
 #, kde-format
@@ -573,7 +570,7 @@ msgid ""
 "Isobars are nuclides having the same mass number, i.e. sum of protons plus "
 "neutrons."
 msgstr ""
-"Izobāri ir nukleīdi, kam ir vienādi masas skaitļi, t.i., protonu un neitronu "
+"Izobāri ir nuklīdi, kam ir vienādi masas skaitļi, t.i., protonu un neitronu "
 "summa."
 
 #: data/knowledge.xml:199
@@ -597,14 +594,14 @@ msgstr ""
 "protona vai neitrona uzbudinājuma to kodolos rezultātā, tādējādi ir "
 "nepieciešamas izmaiņas spinā, lai atbrīvotu papildu enerģiju. Divu "
 "izomērisku pāreju rezultātā tie pāriet uz zemākiem kodola enerģijas līmeņiem:"
-"[br] -> γ-emisija (augstas enerģijas protonu emisija)br][br] -> ķīmiska "
-"izomēra iekšējā pārvēršanās (enerģija tiek izmatota, lai jonizētu atomu)[br] "
-"Pretstatiet to ķīmiska izomēra definīcijai, un izotopa nozīmei, kur "
-"atšķirība ir neitronu skaitam kodolā. Noteikta atoma nestabilie izomēri "
-"parasti tiek apzīmēti ar „m“ (vai arī atomiem, kuriem ir vairāki izomēri — "
-"2m, 3m utt.). Šis apzīmējums parasti tiek rakstīts pēc atoma simbola un "
-"atomnumura (piemēram, Co-58m), bet dažkārt tiek rakstīti arī pirms tā "
-"(piemēram, [sup]m[/sup]Co-58 vai [sup]58m[/sup]Co)."
+"[br] -> γ-emisija (augstas enerģijas fotona emisija)[br] -> iekšējā "
+"konversija (enerģija tiek izmantota, lai jonizētu atomu)[br] Pretstatiet to "
+"ķīmiska izomēra definīcijai, un izotopa nozīmei, kur atšķirība ir neitronu "
+"skaitam kodolā. Noteikta atoma metastabilie izomēri parasti tiek apzīmēti ar "
+"„m“ (vai arī atomiem, kuriem ir vairāki izomēri — 2m, 3m utt.). Šis "
+"apzīmējums parasti tiek rakstīts pēc atoma simbola un atomnumura (piemēram, "
+"Co-58m), bet dažkārt arī pirms tā (piemēram, [sup]m[/sup]Co-58 vai [sup]58m[/"
+"sup]Co)."
 
 #: data/knowledge.xml:207
 #, kde-format
@@ -665,10 +662,9 @@ msgid ""
 "cathode (negative electrode) and an anode (positive electrode) in a "
 "configuration known as a diode."
 msgstr ""
-"Katodstari ir elektronu straumes, kas ir novērojamas vakuma caurulēs. "
-"Piemēram, izsūknētas stikla caurules, kas ir aprīkotas ar vismaz diviem "
-"elekrodiem — katodu (negatīvs elektrods) un anodu (pozitīvs elektrods) — "
-"savienojumos, kas ir pazīstamas kā diode."
+"Katodstari ir elektronu plūsmas, kas novērojamas vakuuma caurulēs, t. i., "
+"izsūknētās stikla caurulēs ar vismaz diviem elektrodiem — katodu (negatīvo "
+"elektrodu) un anodu (pozitīvo elektrodu) — konfigurācijā, ko sauc par diodi."
 
 #: data/knowledge.xml:244 data/knowledge.xml:258 data/knowledge.xml:267
 #: data/knowledge.xml:275
@@ -767,13 +763,13 @@ msgid ""
 "airing cupboard. The term watchglass is derived from the former pocket "
 "watches’ protection glass which was often domed."
 msgstr ""
-"Pulksteņstikls ir apaļa stikla rūts, apmēram 5 — 10 cm diametrā, kas tiek "
+"Pulksteņstikls ir apaļa stikla rūts, apmēram 5–10 cm diametrā, kas tiek "
 "izmantots dažādās eksperimentu tehnikās. Apmale ir izliekta uz augšu, lai "
-"pulksteņstiklā ielietie mazie šķidruma daudzumi varētu iztvaikot."
+"pulksteņstiklā ielietie mazie šķidruma daudzumi varētu iztvaikot. "
 "Iztvaikošana var tikt paātrināta, sildot pulksteņstiklu uz Bunzena degļa. "
 "Pulksteņstikli var arī tikt izmantoti, lai apvākotu Petri traukus vai "
 "mērglāzes, turklāt tie ir piemēroti mazu vielas daudzumu svēršanai vai to "
-"žāvēšanai žāvēšanas skapī. Termins „pulksteņstilks“ ir cēlies no kabatas "
+"žāvēšanai žāvēšanas skapī. Termins „pulksteņstikls“ ir cēlies no kabatas "
 "pulksteņu aizsargstikla, kas bieži ir kupolveidīgs."
 
 #: data/tools.xml:10
@@ -860,8 +856,8 @@ msgid ""
 "synthesis to determine the sample’s purity or to audit whether the synthesis "
 "was successful."
 msgstr ""
-"Ar refraktometru nosaka optiskās vides atstarošanas indeksu. Ja ir zināms "
-"ķīmiskās vielas atstarošanas indekss, tad to pēc sintēzes var izmantot, lai "
+"Ar refraktometru nosaka optiskās vides laušanas koeficientu. Ja ir zināms "
+"ķīmiskās vielas laušanas koeficients, tad to pēc sintēzes var izmantot, lai "
 "noteiktu parauga tīrumu vai pārbaudītu, vai sintēze ir izdevusies."
 
 #: data/tools.xml:32
@@ -893,7 +889,7 @@ msgid ""
 "This homogenizes the fluid in terms of temperature and composition."
 msgstr ""
 "Plītiņas tiek lietotas, lai uzsildītu kolbas un citus traukus. Dažu veidu "
-"plītiņas var radīt magnētisku lauku, lai samaisītu šķidruma ar magnētisku "
+"plītiņas var radīt magnētisku lauku, lai samaisītu šķidrumu ar magnētisku "
 "maisītāju. Šī darbība homogenizē šķīdumu gan temperatūras, gan sastāva ziņā."
 
 #: data/tools.xml:42
@@ -909,8 +905,8 @@ msgid ""
 "protect fragile instruments."
 msgstr ""
 "Lai pasargātu trauslus instrumentus, lieli trauki (piemēram, apaļkolba) tiek "
-"novietoti uz riņķiem, kas izgatavoti no no korķkoka — speciāla viegla "
-"materiāla ar labām izolācijas īpašībām."
+"novietoti uz riņķiem, kas izgatavoti no korķkoka — speciāla viegla materiāla "
+"ar labām izolācijas īpašībām."
 
 #: data/tools.xml:47
 #, kde-format
@@ -938,9 +934,8 @@ msgid ""
 "densities. A valve at the bottom allows the denser fluid to be drained for "
 "transfer to another container."
 msgstr ""
-"Dalāmā piltuve var tikt lietota, lai sadalītu šķidrumu ar atšķirīgiem "
-"blīvumiem maisījumu. Vārsts piltuves apakšā ļauj pārliet šķidrumu ar lielāko "
-"blīvumu citā traukā."
+"Dalāmo piltuvi var izmantot, lai sadalītu dažāda blīvuma šķidrumu maisījumu. "
+"Vārsts piltuves apakšā ļauj nolaist blīvāko šķidrumu citā traukā."
 
 #: data/tools.xml:57
 #, kde-format
@@ -998,7 +993,7 @@ msgstr ""
 #: data/tools.xml:72
 #, kde-format
 msgid "Rotary Evaporator"
-msgstr "rotācijas ietvaicētājs"
+msgstr "Rotācijas iztvaicētājs"
 
 #: data/tools.xml:73
 #, kde-format
@@ -1010,11 +1005,11 @@ msgid ""
 "attaching a vacuum pump, the air pressure and therefore the boiling point of "
 "the fluid can be decreased."
 msgstr ""
-"Rotācijas ietvaicētājs sastāv no karstā vannā ievietots apaļkolbas, un ir "
-"veidots tā, lai iztvaicētu šķīdinātāju. Kolbai rotējot, šķīdinātājs vakuumā "
-"sakrājas uz kondensatora un nopil kondensāta uzkrāšanas kolbā. Šādā veidā "
-"šķīdums var tikt kondensēts vai attīrīts. Pievienojot vakuumpumpi, ir "
-"iespējams samazināt gaisa spiedienu un līdz ar to arī vārīšanās punktu."
+"Rotācijas iztvaicētājs sastāv no apaļkolbas karstā ūdens vannā, un tas ir "
+"paredzēts šķīdinātāju iztvaicēšanai. Kolba rotē, un šķīdinātājs vakuumā "
+"kondensējas uz dzesinātāja un nopil kondensāta savākšanas kolbā. Šādā veidā "
+"šķīdumus var koncentrēt vai attīrīt. Pievienojot vakuumsūkni, var samazināt "
+"gaisa spiedienu un līdz ar to arī šķidruma viršanas temperatūru."
 
 #: data/tools.xml:77
 #, kde-format
@@ -1032,7 +1027,7 @@ msgstr ""
 "Atteces dzesinātājs pakļauj šķidrumu procesam, kura laikā karsēšanas "
 "rezultātā iegūtā gāze tiek savākta kondensatorā. Šķidrums tiek dzesēts līdz "
 "tas kondensējas un pārvēršas atpakaļ sākotnējā šķidrumā. Parasti tas tiek "
-"uzlikts uz apaļkolbas vai vairākām kakla kolbām."
+"uzlikts uz apaļkolbas vai daudzkaklu kolbām."
 
 #: data/tools.xml:82
 #, kde-format
@@ -1257,11 +1252,11 @@ msgid ""
 "platform. A round-bottom flask, by contrast, must be placed on a cork ring "
 "on the stirring platform.\n"
 msgstr ""
-"Šī kolba ir nosaukta par godu ķīmiķim Emīlam Erlenmeijeram (1825—1909). Tai "
+"Šī kolba ir nosaukta par godu ķīmiķim Emīlam Erlenmeijeram (1825–1909). Tai "
 "ir koniska forma ar cilindrveida kakliņu. Pastāv dažādi Erlenmeijera kolbu "
 "veidi laboratorijas darbu veikšanai, kas iedalās šaura un plata kakla "
-"formās. Atkarībā no lietošanas kolbai var būt precizitātes nodalījumi, lai "
-"to varētu savienot ar citām tvertnēm.\n"
+"formās. Atkarībā no lietošanas kolbai var būt precīzi slīpēts šlifs, lai to "
+"varētu savienot ar citām tvertnēm.\n"
 "\t\t<br>\n"
 "\t\tSašaurinātais kakls samazina šķidruma izšļakstīšanās risku, sevišķi "
 "vārīšanas vai strauju reakciju laikā.\n"
@@ -1269,8 +1264,8 @@ msgstr ""
 "\t\tErlenmeijera kolba ir noderīga šķidrumu sajaukšanai vai reakciju "
 "paātrināšanai, maisījumu samaisot vai sakratot. Erlenmeijera kolba ir labi "
 "piemērota izmantošanai uz magnētiskā maisītāja, jo tā var tikt novietota "
-"tieši uz sildīšanas plates. Turpretim apaļkolba ir jānovieto uz korķa koka "
-"gredzena un tikai tad uz plates.\n"
+"tieši uz maisītāja platformas. Turpretim apaļkolba ir jānovieto uz korķa "
+"koka gredzena un tikai tad uz plates.\n"
 
 #: data/tools.xml:153
 #, kde-format
@@ -1344,10 +1339,10 @@ msgid ""
 "is a closed system, the plunger moves outwards. This can be used to measure "
 "the volume of a reaction."
 msgstr ""
-"Gāzu šļirce sastāv no divām daļām — stikla caurules un spiednes. Abas "
-"parasti ir izgatavotas no stikla. Gāze ieplūst stikla caurulē. Tā kā šļirce "
-"ir aizvērta sistēma, tad spiedei pārvietojas ārpus caurules. To var "
-"pielietot reakcijas tilpumu mērīšanai."
+"Gāzu šļirce sastāv no divām daļām — stikla caurules un virzuļa, kas abi "
+"parasti ir izgatavoti no stikla. Gāze ieplūst stikla caurulē, un, tā kā "
+"šļirce ir slēgta sistēma, virzulis pārvietojas uz āru. Tā var izmērīt "
+"reakcijā izdalītās gāzes tilpumu."
 
 #: data/tools.xml:173
 #, kde-format
@@ -1533,7 +1528,7 @@ msgid ""
 "thermal insulation. As such, they are useful for keeping liquids cool or "
 "warm. One well-known example of a Dewar vessel is a Thermos flask."
 msgstr ""
-"fiziķa Džeimsa Djuāra vārdā (1842—1923) nosauktais Djuāra trauks (vai Djuāra "
+"Fiziķa Džeimsa Djuāra vārdā (1842—1923) nosauktais Djuāra trauks (vai Djuāra "
 "kolba) ir dubultsienu vakuumkolba, veidota tā, lai nodrošinātu labu termisko "
 "izolāciju. Šis trauks ir piemērots, lai saglabātu šķidrumus aukstus vai "
 "siltus. Labi zināms Djuāra trauka piemērs ir termoss."
@@ -1555,10 +1550,10 @@ msgid ""
 msgstr ""
 "HPLC tiek lietots, lai atdalītu, identificētu un izmērītu šķīduma "
 "sastāvdaļas. Šķīdinātājā izšķīdināts paraugs tiek augstā spiedienā pumpēts "
-"cauri cieši sapakotu caurulīti. Tā kā dažādas vielas dažādi mijiedarbojas ar "
-"caurulītē esošajiem materiāliem, tās cauri iziet atšķirīgi un atšķirīgos "
-"ātrumos. Tas HPLC padara noderīgu, lai analizētu dažādus maisījumus un "
-"pārbaudītu ķīmisko, bioloģisko un farmaceitisko tīrību."
+"caur cieši pildītu kolonnu. Tā kā dažādas vielas dažādi mijiedarbojas ar "
+"kolonnas materiālu, tās cauri iziet atšķirīgi un atšķirīgos ātrumos. Tas "
+"HPLC padara noderīgu, lai analizētu dažādus maisījumus un pārbaudītu tīrību "
+"ķīmijā, bioloģijā un farmācijā."
 
 #: data/tools.xml:233
 #, kde-format
@@ -1575,8 +1570,8 @@ msgid ""
 "solvents, drying precipitates, or carrying out small-scale heating "
 "experiments."
 msgstr ""
-"Iztvaicēšanas bļodiņā ir mazs siltumizturīgs trauks, kas izgatavots no "
-"karsēta māla. To laboratorijā izmanto, lai karsētu, tvaicētu vai glabātu "
+"Iztvaicēšanas bļodiņa ir mazs siltumizturīgs trauks, kas izgatavots no "
+"apdedzināta māla. To laboratorijā izmanto, lai karsētu, tvaicētu vai glabātu "
 "vielas. Tā kā šis trauks spēj izturēt augstu temperatūru, to drīkst novietot "
 "uz liesmas vai plītiņas. Iztvaicēšanas bļodiņas bieži izmanto šķīdinātāju "
 "iztvaicēšanai, nogulšņu žāvēšanai vai mazu karsēšanas eksperimentu veikšanai."
@@ -1643,8 +1638,8 @@ msgid ""
 "Boron means 'Bor(ax) + (carb)on'. It is found in borax and behaves a lot "
 "like carbon."
 msgstr ""
-"Borona vārds ir veidojies no vārdiem „Bor(ax) + (carb)on“ ('boraks un "
-"oglekis'). Tas ir atrodams boraksā un ir ļoti līdzīgs ogleklim."
+"Bora nosaukums ir veidots no vārdiem „Bor(ax) + (carb)on“ ('boraks un "
+"ogleklis'). Tas ir atrodams boraksā un ir ļoti līdzīgs ogleklim."
 
 #. i18n: tag label attribute value
 #: element_tiny.xml:13
@@ -1655,7 +1650,7 @@ msgstr "Ogleklis"
 #: element_tiny.xml:14
 #, kde-format
 msgid "Latin 'carboneum' for carbon."
-msgstr "Latīņu valodas vārds „carboneum“ nozīmē „ogle“"
+msgstr "Latīņu valodā „carboneum“ ('ogleklis')."
 
 #. i18n: tag label attribute value
 #: element_tiny.xml:15
@@ -1677,7 +1672,7 @@ msgstr "Skābeklis"
 #: element_tiny.xml:18
 #, kde-format
 msgid "Latin 'oxygenium' (forms acids)."
-msgstr "Latīņu valodā „oxygenium“ (veido skābes)"
+msgstr "Latīņu valodā „oxygenium“ ('veido skābes')."
 
 #. i18n: tag label attribute value
 #: element_tiny.xml:19
@@ -1806,7 +1801,10 @@ msgid ""
 "The name comes from the English 'potash' ('pot ashes') because it is found "
 "in caustic potashes. The symbol comes from the Latin 'kalium' for the "
 "original Arabic 'al qaliy' which means alkali."
-msgstr "No arābu valodas vārda „al qualiy“ ('sārms')."
+msgstr ""
+"Nosaukums angļu valodā cēlies no vārda „potash“ ('podu pelni'), jo kālijs ir "
+"atrodams kodīgajā potašā. Simbols cēlies no latīņu „kalium“, kas nāk no "
+"arābu „al qaliy“ ('sārms')."
 
 #. i18n: tag label attribute value
 #: element_tiny.xml:41
@@ -1850,7 +1848,7 @@ msgstr "Vanādijs"
 #: element_tiny.xml:48
 #, kde-format
 msgid "'Vanadis' is another name for the Nordic goddess Freyja."
-msgstr "„Vanadis“ ir cits Ziemeļu dievietes Freijas vārds"
+msgstr "„Vanadis“ ir cits ziemeļu dievietes Freijas vārds."
 
 #. i18n: tag label attribute value
 #: element_tiny.xml:49
@@ -1910,7 +1908,7 @@ msgstr "Niķelis"
 #: element_tiny.xml:58
 #, kde-format
 msgid "'Nickel' was the name of a mountain goblin."
-msgstr "Nosaukums nak no kalnu garia vārda „Nickel“ vācu mitoloģijā."
+msgstr "Nosaukums nāk no kalnu gara vārda „Nickel“ vācu mitoloģijā."
 
 #. i18n: tag label attribute value
 #: element_tiny.xml:59
@@ -1943,7 +1941,7 @@ msgstr "Gallijs"
 #: element_tiny.xml:64
 #, kde-format
 msgid "'Gallia' is an old name for France."
-msgstr "„Gallia“ ir sens Francijas nosaukums"
+msgstr "„Gallia“ ir sens Francijas nosaukums."
 
 #. i18n: tag label attribute value
 #: element_tiny.xml:65
@@ -1965,7 +1963,7 @@ msgstr "Arsēns"
 #: element_tiny.xml:68
 #, kde-format
 msgid "Greek 'arsenikos' for 'male' or 'bold'."
-msgstr "Grieķu valodā „arsenikos“ nozīmē 'vīrietis' vai 'drosmīgs'"
+msgstr "Grieķu valodā „arsenikos“ nozīmē 'vīrietis' vai 'drosmīgs'."
 
 #. i18n: tag label attribute value
 #: element_tiny.xml:69
@@ -1976,7 +1974,7 @@ msgstr "Selēns"
 #: element_tiny.xml:70
 #, kde-format
 msgid "Greek 'selena' for 'moon'."
-msgstr "Grieķu valodā „selena“ nozīmē 'Mēness'"
+msgstr "Grieķu valodā „selena“ nozīmē 'Mēness'."
 
 #. i18n: tag label attribute value
 #: element_tiny.xml:71
@@ -2020,7 +2018,7 @@ msgstr "Stroncijs"
 #: element_tiny.xml:78
 #, kde-format
 msgid "Named after the mineral Strontianit."
-msgstr "Nosaukts minerāla stroncīta vārdā."
+msgstr "Nosaukts minerāla stroncianīta vārdā."
 
 #. i18n: tag label attribute value
 #: element_tiny.xml:79
@@ -2034,7 +2032,7 @@ msgid ""
 "Named after the small town of Ytterby near Stockholm in Sweden. Terbium, "
 "Ytterbium and Erbium are also named after this town."
 msgstr ""
-"Nosaukts ciemata, kas atrodas netālu no Stokholmas Zviedrijā, Iterbī vārdā. "
+"Nosaukts Zviedrijas ciemata Iterbī vārdā, kas atrodas netālu no Stokholmas. "
 "Arī erbijs, terbijs un iterbijs ir nosaukti šī ciemata vārdā."
 
 #. i18n: tag label attribute value
@@ -2094,10 +2092,7 @@ msgstr "Rutēnijs"
 #: element_tiny.xml:90
 #, kde-format
 msgid "Ruthenia is the old name of Russia."
-msgstr ""
-"Rutēnija ir sens pareizticīgo iedzīvotāju apdzīvoto daļu nosaukums Lietuvas "
-"Dižkunigaitijas un Polijas Karalistes robežās. Vēlāk šādi apzīmēja Kijivas "
-"Krievzemes teritorijas."
+msgstr "Rutēnija ir sens Krievzemes nosaukums."
 
 #. i18n: tag label attribute value
 #: element_tiny.xml:91
@@ -2141,7 +2136,7 @@ msgstr "Kadmijs"
 #: element_tiny.xml:98
 #, kde-format
 msgid "Greek 'kadmia' ('Galmei' = Zinc carbonate)."
-msgstr "Grieķu „kadmia“ („Galmei“ = cinka karbonāts)"
+msgstr "Grieķu „kadmia“ („Galmei“ = cinka karbonāts)."
 
 #. i18n: tag label attribute value
 #: element_tiny.xml:99
@@ -2174,7 +2169,7 @@ msgstr "Antimons"
 #: element_tiny.xml:104
 #, kde-format
 msgid "Arabic 'anthos ammonos' for 'blossom of the god Ammon'."
-msgstr "Arābu valoodā „anthos ammonos“ nozīmē 'dieva Amona zieds'."
+msgstr "Arābu valodā „anthos ammonos“ nozīmē 'dieva Amona zieds'."
 
 #. i18n: tag label attribute value
 #: element_tiny.xml:105
@@ -2229,7 +2224,7 @@ msgstr "Bārijs"
 #: element_tiny.xml:114
 #, kde-format
 msgid "Greek 'barys' for 'heavy'."
-msgstr "Grieķu valodā „barys„ nozīmē 'smags'."
+msgstr "Grieķu valodā „barys“ nozīmē 'smags'."
 
 #. i18n: tag label attribute value
 #: element_tiny.xml:115
@@ -2406,8 +2401,8 @@ msgid ""
 "Like Yttrium, Terbium and Erbium, this is named after the Swedish town of "
 "Ytterby."
 msgstr ""
-"Līdzīgi kā Itrijs, terbijs un erbijs nosaukums ir cēlies no Zviedrijas ciema "
-"Iterbī."
+"Līdzīgi kā itrijs, terbijs un erbijs, arī šis elements ir nosaukts "
+"Zviedrijas ciemata Iterbī vārdā."
 
 #. i18n: tag label attribute value
 #: element_tiny.xml:143
@@ -2463,9 +2458,9 @@ msgid ""
 "symbol comes from the old German name for the element 'wolfram', which "
 "described how tungsten interacts with tin 'like a wolf eats a sheep (ram)'."
 msgstr ""
-"Nosaukums izcelsme ir senvācu elementa nosaukums „Wolfram“, kas apraksta "
-"volframa mijiedarbību ar alvu „kā vilks apēd aitu“ („wolf“ 'vilks'; „ram“ "
-"'aita')."
+"Nosaukums cēlies no zviedru „tung sten“ ('smags akmens'). Simbols cēlies no "
+"senā vācu elementa nosaukuma „Wolfram“, kas apraksta volframa mijiedarbību "
+"ar alvu „kā vilks apēd aunu“ („wolf“ 'vilks', „ram“ 'auns')."
 
 #. i18n: tag label attribute value
 #: element_tiny.xml:151
@@ -2509,7 +2504,7 @@ msgstr "Platīns"
 #: element_tiny.xml:158
 #, kde-format
 msgid "Spanish 'platina' means 'small silver'."
-msgstr "Spāņu valodā „platina“ nozīmē 'mazais sudrabs'"
+msgstr "Spāņu valodā „platina“ nozīmē 'mazais sudrabs'."
 
 #. i18n: tag label attribute value
 #: element_tiny.xml:159
@@ -2553,7 +2548,7 @@ msgstr "Svins"
 #: element_tiny.xml:166
 #, kde-format
 msgid "Latin 'plumbum' for Lead."
-msgstr "Latīņu valodā „plumbum“ nozīmē svins."
+msgstr "Latīņu valodā „plumbum“ nozīmē 'svins'."
 
 #. i18n: tag label attribute value
 #: element_tiny.xml:167
@@ -2565,7 +2560,7 @@ msgstr "Bismuts"
 #, kde-format
 msgid "The old name of Bismuth is 'Wismut', which stood for 'white mass'."
 msgstr ""
-"Bismuta vecais nosaukums vācu valodā ir „Wismuth“, kas nozīmē 'baltā masa'."
+"Bismuta vecais nosaukums vācu valodā ir „Wismut“, kas nozīmē 'baltā masa'."
 
 #. i18n: tag label attribute value
 #: element_tiny.xml:169
@@ -2587,7 +2582,7 @@ msgstr "Astats"
 #: element_tiny.xml:172
 #, kde-format
 msgid "Greek 'astator' for 'changing'."
-msgstr "Grieķu valodā „astator“ nozīmē 'nestabils'"
+msgstr "Grieķu valodā „astator“ nozīmē 'nestabils'."
 
 #. i18n: tag label attribute value
 #: element_tiny.xml:173
@@ -2622,7 +2617,7 @@ msgstr "Rādijs"
 #: element_tiny.xml:178
 #, kde-format
 msgid "Latin 'radius' for 'beam', as it is radioactive."
-msgstr "Latīņu valodā „radius“ nozīmē 'stars', jo tas radioaktīvs"
+msgstr "Latīņu valodā „radius“ nozīmē 'stars', jo tas ir radioaktīvs."
 
 #. i18n: tag label attribute value
 #: element_tiny.xml:179
@@ -2644,7 +2639,7 @@ msgstr "Torijs"
 #: element_tiny.xml:182
 #, kde-format
 msgid "Named after the Norse god of thunder: Thor"
-msgstr "Nosaukts vācu pērkona dieva Tora vārdā."
+msgstr "Nosaukts skandināvu pērkona dieva Tora vārdā."
 
 #. i18n: tag label attribute value
 #: element_tiny.xml:183
@@ -2658,8 +2653,8 @@ msgid ""
 "Greek 'protos' for 'ancester'. Protactinium is named in this way because "
 "Actinium is a product of decay radiation of Protactinium."
 msgstr ""
-"Grieķu valodā „protos“ ir 'sencis'. Protaktīnijs tabulā atrodas pirms "
-"aktīnija."
+"Grieķu valodā „protos“ nozīmē 'priekštecis'. Protaktīnijs ir nosaukts tā, jo "
+"aktīnijs ir protaktīnija radioaktīvās sabrukšanas produkts."
 
 #. i18n: tag label attribute value
 #: element_tiny.xml:185
@@ -2934,7 +2929,7 @@ msgid ""
 "Reactions (Dubna, Russia) where superheavy elements are synthesized."
 msgstr ""
 "Vēsturiski pazīstams kā ekasvins. Nosaukts par godu Fļorova kodolreakciju "
-"laboratorijai (Dubna, Krievija), kurā tiek sintezēti smagie elementi."
+"laboratorijai (Dubna, Krievija), kurā tiek sintezēti supersmagie elementi."
 
 #. i18n: tag label attribute value
 #: element_tiny.xml:231
@@ -2982,7 +2977,7 @@ msgid ""
 "this element. Historically known as eka-astatine."
 msgstr ""
 "Nosaukts par godu ASV štatam Tenesī, kurā atrodas Okridžas Nacionālā "
-"Laboratorija un Vanderbiltas universitāte, kas kopā atklāja šo elementu. "
+"laboratorija un Vanderbiltas universitāte, kas kopā atklāja šo elementu. "
 "Vēsturiski tas ir zināms kā ekaastats."
 
 #. i18n: tag label attribute value
@@ -2999,7 +2994,7 @@ msgid ""
 msgstr ""
 "Nosaukts par godu profesoram Jurijam Oganesjanam, kurš nodarbojas ar "
 "transaktinīda elementu izpēti. Vēsturiski tas pazīstams ar nosaukumu "
-"ekaradons, bet pirms 1960. gada kā ekaemanācijs."
+"ekaradons, bet pirms 1960. gada kā ekaemanācija."
 
 #: libscience/psetables.cpp:152
 #, kde-format
@@ -3035,7 +3030,7 @@ msgstr "Ķīmiskais kalkulators"
 #: src/calculator/calculator.cpp:61 src/calculator/calculator.cpp:105
 #, kde-format
 msgid "Equation Balancer"
-msgstr "Vienādojumu risinātājs"
+msgstr "Vienādojumu izlīdzinātājs"
 
 #. i18n: ectx: property (text), item, widget (QTreeWidget, tree)
 #: src/calculator/calculator.cpp:91 src/calculator/calculator.ui:56
@@ -3151,7 +3146,7 @@ msgid ""
 "equations and see how the concentration of a species changes in function of "
 "another one.</li></ul>"
 msgstr ""
-"<big>Laipni lūgti „Kalzium“ kalkulatoros!<br /></big>\n"
+"<big>Laipni lūdzam „Kalzium“ kalkulatoros!<br /></big>\n"
 "<p>Šis kalkulators satur dažādus apakškalkulatorus dažādu uzdevumu veikšanai."
 "</p>\n"
 "<p>„Kalzium“ piedāvā šādus kalkulatorus:</p>\n"
@@ -3161,23 +3156,22 @@ msgstr ""
 "<li><b>Koncentrāciju kalkulators<br /></b>Varat aprēķināt dažādus daudzumus, "
 "kuru starpā ir:</li>\n"
 "<ul type=\"circle\"><li>Vielas daudzums</li>\n"
-"<li>Šķīdinātāja daudzums</li>\n"
+"<li>Šķīdinātāja tilpums</li>\n"
 "<li>Vielas koncentrācija</li></ul>\n"
 "<p>Tāpat šis kalkulators piedāvā dažādas mērvienības un dažādas daudzumu "
 "noteikšanas metodes.</p>\n"
-"<li><b>Atomu kalkulators<br /></b>Šis kalkulators izmanto „Kalzium“ esošos "
-"elementu atomu datus, lai aprēķinātu sagaidāmu vielas masu pēc noteikta "
-"laika.</li>\n"
+"<li><b>Kodolu kalkulators<br /></b>Šis kalkulators izmanto „Kalzium“ esošos "
+"kodolu datus, lai aprēķinātu sagaidāmu vielas masu pēc noteikta laika.</li>\n"
 "<li><b>Gāzes kalkulators<br /></b>Šis kalkulators spēj aprēķināt "
 "temperatūras, spiediena, tilpuma, gāzes daudzuma un citas vērtības dažādām "
-"ideālām un ne ideālām gāzēm.</li>\n"
-"<li><b>Vienādojumu līdzsvarotājs<br /></b>Šis kalkulators palīdz līdzsvarot "
-"ķīmiskos vienādojumus.</li>\n"
-"<li><b>Titrēšanas kalkulators<br /></b>Šis kalkulators mēģina atrast pH "
-"metra līdzsvara punktu pēc titrēšanas, kas vislabāk atbilst hiperboliskajam "
-"tangensam. Tāpat varat to izmantot, lai atrisinātu vienādojumu līdzsvara "
-"sistēmu un redzētu, kā vielas koncentrācija izmainās starp funkcijām.</li></"
-"ul>"
+"ideālām un neideālām gāzēm.</li>\n"
+"<li><b>Vienādojumu izlīdzinātājs<br /></b>Šis kalkulators izlīdzina ķīmiskos "
+"vienādojumus.</li>\n"
+"<li><b>Titrēšanas kalkulators<br /></b>Šis kalkulators mēģina atrast ar pH "
+"metru sekotas titrēšanas ekvivalences punktu, vislabāk pielāgojot to "
+"hiperboliskajam tangensam. Tāpat varat to izmantot, lai atrisinātu līdzsvara "
+"vienādojumu sistēmu un redzētu, kā vienas vielas koncentrācija mainās "
+"atkarībā no citas.</li></ul>"
 
 #: src/calculator/concCalculator.cpp:892
 #, kde-format
@@ -3304,7 +3298,7 @@ msgstr ""
 "<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
 "size:12pt; font-weight:600;\">Daļa no norādītajiem datiem nav nepieciešama. "
-"Piemēram, ja norādījāt izšķīdinātās vielas daudzumu molos, jums nav jānorāda "
+"Piemēram, ja norādāt izšķīdušās vielas daudzumu molos, jums nav jānorāda "
 "izšķīdušās vielas molmasa.</span></p></body></html>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
@@ -3335,7 +3329,7 @@ msgstr "Šajā lodziņā varat norādīt izšķīdušās vielas daudzumu šķīd
 #: src/calculator/concCalculator.ui:69
 #, kde-format
 msgid "The method by which you want to specify the amount of solute"
-msgstr "Metode, kādā vēlaties norādīt izšķīdušās vielas daudzumu."
+msgstr "Metode, kādā vēlaties norādīt izšķīdušās vielas daudzumu"
 
 #. i18n: ectx: property (whatsThis), widget (KComboBox, amtSltType)
 #: src/calculator/concCalculator.ui:72
@@ -3345,7 +3339,7 @@ msgid ""
 "specified, i.e. mass, moles or volume."
 msgstr ""
 "Šajā lodziņā varat mainīt veidu, kādā tiek norādīts izšķīdušās vielas "
-"daudzums, piemēram, masa, moli vai tilpums."
+"daudzums, t. i., masa, moli vai tilpums."
 
 #. i18n: ectx: property (text), widget (QLabel, label_39)
 #: src/calculator/concCalculator.ui:79
@@ -3357,7 +3351,7 @@ msgstr "<big><b>Izšķīdušās vielas molmasa:</b></big>"
 #: src/calculator/concCalculator.ui:89
 #, kde-format
 msgid "<big>Specify the molar mass of the solute</big>"
-msgstr "<big>Norādiet izšķīdušās viela molmasu</big>"
+msgstr "<big>Norādiet izšķīdušās vielas molmasu</big>"
 
 #. i18n: ectx: property (whatsThis), widget (QDoubleSpinBox, molarMass)
 #: src/calculator/concCalculator.ui:92
@@ -3417,7 +3411,7 @@ msgstr ""
 #: src/calculator/concCalculator.ui:158
 #, kde-format
 msgid "<big><b>Amount of Solvent:</b></big>"
-msgstr "<big><b>Šķīduma daudzums:</b></big>"
+msgstr "<big><b>Šķīdinātāja daudzums:</b></big>"
 
 #. i18n: ectx: property (toolTip), widget (QDoubleSpinBox, amtSolvent)
 #: src/calculator/concCalculator.ui:168
@@ -3435,7 +3429,7 @@ msgstr "Šajā lodziņā varat norādīt šķīdinātāja daudzumu šķīdumā."
 #: src/calculator/concCalculator.ui:184
 #, kde-format
 msgid "<big>The method by which you want to specify volume</big>"
-msgstr "<big>Metode, kādā vēlaties norādīt tilpumu.</big>"
+msgstr "<big>Metode, kādā vēlaties norādīt tilpumu</big>"
 
 #. i18n: ectx: property (whatsThis), widget (KComboBox, amtSlvtType)
 #: src/calculator/concCalculator.ui:187
@@ -3444,8 +3438,8 @@ msgid ""
 "This box is used to change the mode in which amount of solvent is specified, "
 "i.e. mass, moles or volume."
 msgstr ""
-"Šajā lodziņā varat mainīt veidu, kādā tiek norādīts šķīdinātāja daudzums, "
-"piemēram, masa, moli vai tilpums."
+"Šajā lodziņā varat mainīt veidu, kādā tiek norādīts šķīdinātāja daudzums, t. "
+"i., masa, moli vai tilpums."
 
 #. i18n: ectx: property (text), widget (QLabel, label_42)
 #: src/calculator/concCalculator.ui:194
@@ -3457,8 +3451,7 @@ msgstr "<big><b>Šķīdinātāja molmasa:</b></big>"
 #: src/calculator/concCalculator.ui:204
 #, kde-format
 msgid "<big>Specify the molar mass of the solvent</big>"
-msgstr ""
-"<big>Šis lodziņš tiek izmantots, lai norādītu šķīdinātāja molmasu</big>"
+msgstr "<big>Norādiet šķīdinātāja molmasu</big>"
 
 #. i18n: ectx: property (whatsThis), widget (QDoubleSpinBox, molarMassSolvent)
 #: src/calculator/concCalculator.ui:207
@@ -3544,7 +3537,7 @@ msgstr "Norādiet šķīdinātāja blīvuma vienības"
 #: src/calculator/concCalculator.ui:315
 #, kde-format
 msgid "<big>Specify the unit/method for specifying concentration</big>"
-msgstr "<big>Norādiet koncentrāciju precizēšanas vienību/metodi</big>"
+msgstr "<big>Norādiet koncentrācijas norādīšanas vienību/metodi</big>"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, amtSlvt_unit)
 #: src/calculator/concCalculator.ui:322
@@ -3573,7 +3566,7 @@ msgstr "<big>Šķīdinātāja molmasas vienības</big>"
 #: src/calculator/concCalculator.ui:335 src/calculator/concCalculator.ui:381
 #, kde-format
 msgid "(g/mole)"
-msgstr "(g/molu)"
+msgstr "(g/mol)"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, densSlt_unit)
 #: src/calculator/concCalculator.ui:345
@@ -3588,14 +3581,14 @@ msgid ""
 "This box is used to specify the units of the density of the solute. This is "
 "required only if you are specifying the amount of solute in terms of volume."
 msgstr ""
-"Šajā lodziņā varat norādīt izšķīdinātās vielas blīvuma vienības. Tas ir "
-"nepieciešams tikai tad, ja izšķīdinātās vielas daudzumu norādiet kā tilpumu."
+"Šajā lodziņā varat norādīt izšķīdušās vielas blīvuma vienības. Tas ir "
+"nepieciešams tikai tad, ja izšķīdušās vielas daudzumu norādāt kā tilpumu."
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, amtSlt_unit)
 #: src/calculator/concCalculator.ui:355
 #, kde-format
 msgid "<big>Specify the units for the amount of solute</big>"
-msgstr "<big>Norādiet šķīdinātāja daudzuma vienības</big>"
+msgstr "<big>Norādiet izšķīdušās vielas daudzuma vienības</big>"
 
 #. i18n: ectx: property (whatsThis), widget (KComboBox, amtSlt_unit)
 #: src/calculator/concCalculator.ui:358
@@ -3604,13 +3597,13 @@ msgid ""
 "This box is used to specify the units for the amount of solute in the "
 "solution."
 msgstr ""
-"Šajā lodziņā varat norādīt izšķīdinātās vielas daudzuma šķīdumā vienības."
+"Šajā lodziņā varat norādīt šķīdumā izšķīdušās vielas daudzuma vienības."
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_17)
 #: src/calculator/concCalculator.ui:365
 #, kde-format
 msgid "<big>Units for molar mass of solute</big>"
-msgstr "<big>Izškīdušās vielas molmasas vienības</big>"
+msgstr "<big>Izšķīdušās vielas molmasas vienības</big>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_17)
 #. i18n: ectx: property (text), widget (QLabel, label_4)
@@ -3652,8 +3645,8 @@ msgid ""
 "b></big>"
 msgstr ""
 "<big><b>Pamēģiniet izmainīt daudzumus un apskatieties, kā dinamiski izmainās "
-"arī citas vērtības.<br />Masa un moli ir dotajai gāzes ir savstarpēji "
-"atkarīgi.</b></big>"
+"arī citas vērtības.<br />Dotajai gāzei masa un moli ir tieši atkarīgi.</b></"
+"big>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: src/calculator/gasCalculator.ui:42
@@ -3763,7 +3756,7 @@ msgid ""
 "bars, etc."
 msgstr ""
 "Šajā lodziņā varat norādīt gāzes spiediena vienības, piemēram, atmosfēras, "
-"bāri, u.c."
+"bāri u. c."
 
 #. i18n: ectx: property (text), widget (QLabel, label_29)
 #: src/calculator/gasCalculator.ui:181
@@ -3775,7 +3768,7 @@ msgstr "<big><b>Temperatūra:</b></big>"
 #: src/calculator/gasCalculator.ui:191
 #, kde-format
 msgid "<!----><big>Specify the temperature of the gas</big>"
-msgstr "<!----><big>Precizējiet gāzes temperatūru</big>"
+msgstr "<!----><big>Norādiet gāzes temperatūru</big>"
 
 #. i18n: ectx: property (whatsThis), widget (QDoubleSpinBox, temp)
 #: src/calculator/gasCalculator.ui:194
@@ -3833,7 +3826,7 @@ msgstr "Šajā lodziņā varat mainīt tilpuma mērvienību, piemēram, litri."
 #: src/calculator/gasCalculator.ui:286
 #, kde-format
 msgid "Data for non-ideal gases"
-msgstr "Ne ideālu gāzu dati"
+msgstr "Neideālu gāzu dati"
 
 #. i18n: ectx: property (text), widget (QLabel, label_30)
 #: src/calculator/gasCalculator.ui:294
@@ -3851,7 +3844,7 @@ msgstr "<big><b>Van der Vālsa konstante „a“:</b></big>"
 #: src/calculator/gasCalculator.ui:314
 #, kde-format
 msgid "Specify the units of the van der Waals constant 'b'"
-msgstr "Norādiet Van der Vālsa konstantes „b“ mērvienību"
+msgstr "Norādiet van der Vālsa konstantes „b“ mērvienību"
 
 #. i18n: ectx: property (whatsThis), widget (QDoubleSpinBox, b)
 #: src/calculator/gasCalculator.ui:317
@@ -3861,14 +3854,14 @@ msgid ""
 "This is required only for a real gas. It can be marked as 0.0 for an ideal "
 "gas."
 msgstr ""
-"Šo lodziņu varat lietot, lai norādītu Van der Vālsa konstanti „b“ gāzei. Tas "
+"Šo lodziņu varat lietot, lai norādītu van der Vālsa konstanti „b“ gāzei. Tas "
 "ir vajadzīgs tikai reālai gāzei. Ideālai gāzei to var atzīmēt kā 0,0."
 
 #. i18n: ectx: property (toolTip), widget (QDoubleSpinBox, a)
 #: src/calculator/gasCalculator.ui:330
 #, kde-format
 msgid "Specify the units of the van der Waals constant 'a'"
-msgstr "Norādiet Van der Vālsa konstantes „a“ mērvienību"
+msgstr "Norādiet van der Vālsa konstantes „a“ mērvienību"
 
 #. i18n: ectx: property (whatsThis), widget (QDoubleSpinBox, a)
 #: src/calculator/gasCalculator.ui:333
@@ -3878,14 +3871,14 @@ msgid ""
 "This is required only for a real gas. It can be marked as 0.0 for an ideal "
 "gas."
 msgstr ""
-"Šo lodziņu varat izmantot, lai norādītu Van der Vālsa konstanti „a“ gāzei. "
+"Šo lodziņu varat izmantot, lai norādītu van der Vālsa konstanti „a“ gāzei. "
 "Tas ir vajadzīgs tikai reālai gāzei. Ideālai gāzei to var atzīmēt kā 0,0."
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, b_unit)
 #: src/calculator/gasCalculator.ui:348
 #, kde-format
 msgid "The units of the van der Waals constant 'b'"
-msgstr "Van der Vālsa konstantes „b“ mērvienību"
+msgstr "van der Vālsa konstantes „b“ mērvienība"
 
 #. i18n: ectx: property (whatsThis), widget (KComboBox, b_unit)
 #: src/calculator/gasCalculator.ui:351
@@ -3893,7 +3886,7 @@ msgstr "Van der Vālsa konstantes „b“ mērvienību"
 msgid ""
 "This can be used to specify the units of the van der Waals constant 'b'."
 msgstr ""
-"Šo varat izmantot, lai norādītu Van der Vālsa konstantes „b“ mērvienību."
+"Šo varat izmantot, lai norādītu van der Vālsa konstantes „b“ mērvienību."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/calculator/gasCalculator.ui:358
@@ -3911,7 +3904,7 @@ msgstr "litrs^2 atmosfēra/mol^2"
 #: src/calculator/gasCalculator.ui:434
 #, kde-format
 msgid "Click to reset all values to initial values"
-msgstr "Noklikšķiniet, lai atstatītu visas vērtības uz sākotnējām"
+msgstr "Noklikšķiniet, lai atiestatītu visas vērtības uz sākotnējām"
 
 #: src/calculator/nuclearCalculator.cpp:389
 #, kde-format
@@ -4011,9 +4004,7 @@ msgstr "<big>Norādiet radioaktīvā izotopa pussabrukšanas periodu</big>"
 #: src/calculator/nuclearCalculator.ui:95
 #, kde-format
 msgid "This box is used to specify the half-life of the above isotope."
-msgstr ""
-"Šajā lodziņā varat norādīt norādīt augšā esošā izotopa pussabrukšanas "
-"periodu."
+msgstr "Šajā lodziņā varat norādīt augšā esošā izotopa pussabrukšanas periodu."
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, halfLife_unit)
 #: src/calculator/nuclearCalculator.ui:108
@@ -4027,7 +4018,7 @@ msgstr "<big>Pussabrukšanas perioda mērvienība</big>"
 msgid ""
 "This box is used to specify the unit of half-life, e.g. years, seconds, etc."
 msgstr ""
-"Šajā lodziņā varat izmantot pussabrukšanas perioda mērvienību, piemēram, "
+"Šajā lodziņā varat norādīt pussabrukšanas perioda mērvienību, piemēram, "
 "gadi, sekundes utt."
 
 #. i18n: ectx: property (text), item, widget (KComboBox, halfLife_unit)
@@ -4114,7 +4105,7 @@ msgstr "<big>Atommasas vienība</big>"
 #: src/calculator/nuclearCalculator.ui:190
 #, kde-format
 msgid "grams / mole"
-msgstr "grami / molā"
+msgstr "grami / molu"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
 #: src/calculator/nuclearCalculator.ui:200
@@ -4129,7 +4120,7 @@ msgid ""
 "This box is used to decide what you want to calculate, choose among 'Time', "
 "'Initial amount of the substance' and 'Final amount of the substance'."
 msgstr ""
-"Šis lodziņš tiek izmantots, lai izlemtu, ko vēlaties aprēķināt, izvēlieties "
+"Šis lodziņš tiek izmantots, lai izlemtu, ko vēlaties aprēķināt. Izvēlieties "
 "no „Laiks“, „Vielas sākotnējais daudzums“ un „Vielas beigu daudzums“."
 
 #. i18n: ectx: property (text), item, widget (KComboBox, mode)
@@ -4179,7 +4170,7 @@ msgstr "<big><b>Beigu daudzums:</b></big>"
 #: src/calculator/nuclearCalculator.ui:282
 #, kde-format
 msgid "<big>Specify the final amount of the substance</big>"
-msgstr "<big>Norādiet vielas beigu summu</big>"
+msgstr "<big>Norādiet vielas beigu daudzumu</big>"
 
 #. i18n: ectx: property (whatsThis), widget (QDoubleSpinBox, finalAmt)
 #: src/calculator/nuclearCalculator.ui:285
@@ -4198,7 +4189,7 @@ msgstr "<big><b>Laiks:</b></big>"
 #: src/calculator/nuclearCalculator.ui:308
 #, kde-format
 msgid "<big>Specify the time elapsed here</big>"
-msgstr "<big>Norādiet pavadīto laiku</big>"
+msgstr "<big>Norādiet pagājušo laiku</big>"
 
 #. i18n: ectx: property (whatsThis), widget (QDoubleSpinBox, time)
 #: src/calculator/nuclearCalculator.ui:311
@@ -4224,7 +4215,7 @@ msgid ""
 "initial amount of the substance, i.e. mass or moles."
 msgstr ""
 "Šajā lodziņā varat mainīt veidu, kādā vēlaties norādīt vielas sākotnējo "
-"daudzumu, piemēram, masu vai molus."
+"daudzumu, t. i., masu vai molus."
 
 #. i18n: ectx: property (text), item, widget (KComboBox, initAmtType)
 #. i18n: ectx: property (text), item, widget (KComboBox, finalAmtType)
@@ -4247,14 +4238,14 @@ msgid ""
 "This box can be used to change the mode in which you want to specify the "
 "final amount of the substance, i.e. mass or moles."
 msgstr ""
-"Šajā lodziņā varat mainītu veidu, kādā vēlaties norādīt vielas beigu "
-"daudzumu, piemēram, masu vai molus."
+"Šajā lodziņā varat mainīt veidu, kādā vēlaties norādīt vielas beigu "
+"daudzumu, t. i., masu vai molus."
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, initAmt_unit)
 #: src/calculator/nuclearCalculator.ui:380
 #, kde-format
 msgid "<big>Specify the unit of initial amount of the substance</big>"
-msgstr "<big>Norādīt vielas sākotnējā daudzuma mērvienību</big>"
+msgstr "<big>Norādiet vielas sākotnējā daudzuma mērvienību</big>"
 
 #. i18n: ectx: property (whatsThis), widget (KComboBox, initAmt_unit)
 #: src/calculator/nuclearCalculator.ui:383
@@ -4318,7 +4309,7 @@ msgstr "trojas unces"
 #: src/calculator/nuclearCalculator.ui:420
 #, kde-format
 msgid "<big>Specify the units of the final amount</big>"
-msgstr "<big>Norādiet beigu summas mērvienību</big>"
+msgstr "<big>Norādiet beigu daudzuma mērvienību</big>"
 
 #. i18n: ectx: property (whatsThis), widget (KComboBox, finalAmt_unit)
 #: src/calculator/nuclearCalculator.ui:423
@@ -4354,7 +4345,7 @@ msgstr "<big><b>Laiks pussabrukšanas periodos</b></big>"
 #: src/calculator/nuclearCalculator.ui:521
 #, kde-format
 msgid "<big>Specify the time elapsed by moving the slider</big>"
-msgstr "<big>Norādiet pavadīto laiku, virzot slīdni</big>"
+msgstr "<big>Norādiet pagājušo laiku, virzot slīdni</big>"
 
 #. i18n: ectx: property (whatsThis), widget (QSlider, slider)
 #: src/calculator/nuclearCalculator.ui:524
@@ -4370,7 +4361,7 @@ msgstr ""
 #: src/calculator/nuclearCalculator.ui:537
 #, kde-format
 msgid "<big>The number of half-lives elapsed</big>"
-msgstr "<big>Pavadītu pussabrukšanas periodu skaits</big>"
+msgstr "<big>Pagājušo pussabrukšanas periodu skaits</big>"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, error)
 #: src/calculator/nuclearCalculator.ui:569
@@ -4394,8 +4385,7 @@ msgstr "Daudzums vienmēr tiek norādīts kā masa"
 #: src/calculator/settings_calc.ui:74
 #, kde-format
 msgid "Assume Gas is ideal (i.e. do not show Van der Waals co-efficients)"
-msgstr ""
-"Pieņemt, ka gāze ir ideāla (piemēram, nerādīt Van der Vālsa koeficientus)"
+msgstr "Pieņemt, ka gāze ir ideāla (t. i., nerādīt van der Vālsa koeficientus)"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_2)
 #: src/calculator/settings_calc.ui:100
@@ -4407,7 +4397,7 @@ msgstr "Masas kalkulators"
 #: src/calculator/settings_calc.ui:106
 #, kde-format
 msgid "Show details such as aliases"
-msgstr "Rādīt sīkāku informāciju, piemēram, aizstājvārdus."
+msgstr "Rādīt sīkāku informāciju, piemēram, aizstājvārdus"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox)
 #: src/calculator/settings_calc.ui:113
@@ -4419,7 +4409,7 @@ msgstr "Rādīt „Pievienot aizstājvārdu“ cilni"
 #: src/calculator/settings_calc.ui:140
 #, kde-format
 msgid "Amount of solute is always specified in terms of mass"
-msgstr "Izšķīdinātās vielas daudzums vienmēr tiek norādīts kā masa"
+msgstr "Izšķīdušās vielas daudzums vienmēr tiek norādīts kā masa"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_solventVolume)
 #: src/calculator/settings_calc.ui:147
@@ -4463,7 +4453,7 @@ msgstr "Teorētiskā līkne"
 #: src/calculator/titrationCalculator.cpp:202
 #, kde-format
 msgid "Approximated curve"
-msgstr "Aptuvenā līkne"
+msgstr "Aproksimētā līkne"
 
 #: src/calculator/titrationCalculator.cpp:202
 #, kde-format
@@ -4552,7 +4542,7 @@ msgid ""
 "Solve an equilibrium system and see how the concentration of one ion (Y) "
 "changes in function of another one (X)"
 msgstr ""
-"Atrisināt vienādojumu sistēmu un skatīt, kā viena jona (Y) koncentrācija "
+"Atrisināt līdzsvara sistēmu un skatīt, kā viena jona (Y) koncentrācija "
 "mainās atkarībā no otra (X) koncentrācijas"
 
 #. i18n: ectx: property (text), widget (QTableWidget, tableWidget)
@@ -4675,7 +4665,7 @@ msgstr "Iepriekšējais"
 #: src/detailinfodlg.cpp:48
 #, kde-format
 msgid "Goes to the previous element"
-msgstr "Atgriezties pie iepriekšējā elementa"
+msgstr "Pāriet uz iepriekšējo elementu"
 
 #: src/detailinfodlg.cpp:147
 #, kde-format
@@ -4712,7 +4702,7 @@ msgstr "Vārīšanās punkts"
 #: src/detailinfodlg.cpp:193 src/exportdialog.cpp:137
 #, kde-format
 msgid "Electron Affinity"
-msgstr "Elektronu pievilkšanās spēja"
+msgstr "Elektronu afinitāte"
 
 #: src/detailinfodlg.cpp:200
 #, kde-format
@@ -4759,7 +4749,7 @@ msgstr "Vikipēdija (%1)"
 #: src/detailinfodlg.cpp:302
 #, kde-format
 msgid "Neutrons"
-msgstr "Neitrons"
+msgstr "Neitroni"
 
 #. i18n: ectx: property (text), widget (QTableWidget, table)
 #: src/detailinfodlg.cpp:304 src/molcalcwidgetbase.ui:228
@@ -5134,9 +5124,9 @@ msgid ""
 "H<b><sup>+</sup></b> + <b>2</b> O -&gt; <b>2</b> H<b><sub>2</sub></"
 "b>O<b><sup>2+</sub></b>)"
 msgstr ""
-"Vienādojumu risinātājs ļauj vienādot ķīmisko vienādojumu.<br> <br><b>Mainīgo "
-"izmantošana</b><br>Lai izteiktu mainīgos elementu daudzumus, elementa "
-"simbola priekšā rakstiet vienu rakstzīmi, kā parādīts šajā piemērā: "
+"Vienādojumu izlīdzinātājs ļauj izlīdzināt ķīmisko vienādojumu.<br> "
+"<br><b>Mainīgo izmantošana</b><br>Lai izteiktu mainīgos elementu daudzumus, "
+"elementa simbola priekšā rakstiet vienu rakstzīmi, kā parādīts šajā piemērā: "
 "<br><i>aH + bO -> 5H2O</i> (Rezultāts: <b>10</b> H + <b>5</b> O -&gt; <b>5</"
 "b> H<sub>2</sub>O)<br>Atrisinot šo izteiksmi, tiks parādīti vajadzīgie "
 "ūdeņraža un skābekļa daudzumi.<br><br><b>Elektrisko lādiņu definēšana</"
@@ -5156,7 +5146,7 @@ msgstr "Vienādojums:"
 #: src/equationview.ui:63 src/equationview.ui:66
 #, kde-format
 msgid "Enter the equation you want to balance in this field."
-msgstr "Šajā laukā ierakstiet atrisināmo vienādojumu."
+msgstr "Šajā laukā ierakstiet izlīdzināmo vienādojumu."
 
 #. i18n: ectx: property (text), widget (QLineEdit, lineEdit)
 #: src/equationview.ui:69
@@ -5169,7 +5159,7 @@ msgstr "aCH3(CH2)3COOH + bO2 -> cH2O + dCO2"
 #: src/equationview.ui:79 src/equationview.ui:82
 #, kde-format
 msgid "If you press this button the equation above will be balanced."
-msgstr "Ja nospiedīsiet šo pogu, augšā esošais vienādojums tiks atrisināts."
+msgstr "Ja nospiedīsiet šo pogu, augšā esošais vienādojums tiks izlīdzināts."
 
 #. i18n: ectx: property (text), widget (QPushButton, calculateButton)
 #: src/equationview.ui:85
@@ -5315,7 +5305,7 @@ msgstr "Elementi ar aptuveni šādu vārīšanās temperatūru:"
 #: src/gradientwidget_impl.cpp:184
 #, kde-format
 msgid "No elements with a boiling point around this temperature"
-msgstr "Nav neviena elementa ar aptuveni šādu vārīšanas temperatūru"
+msgstr "Nav neviena elementa ar aptuveni šādu vārīšanās temperatūru"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: src/isotopetable/isotopedialog.ui:69
@@ -5333,7 +5323,8 @@ msgid ""
 "<p>Scroll using left-clicking and dragging / scroll feature.</p>"
 msgstr ""
 "<p><b>Informācija</b></p>\n"
-"<p>Lai uzzinātu vairāk par elementu, spiediet uz tā ar peles labo pogu.</p>\n"
+"<p>Lai uzzinātu vairāk par elementu, noklikšķiniet uz tā ar peles labo pogu."
+"</p>\n"
 "<p>Tuviniet vai tāliniet ar peles rullīti vai tuvināšanas rīku.</p>\n"
 "<p>Ritiniet ar peles kreiso pogu un vilkšanu vai ritināšanas rīku.</p>"
 
@@ -5419,7 +5410,7 @@ msgstr "Pussabrukšanas periods: nezināms"
 #: src/isotopetable/isotopetabledialog.cpp:82
 #, kde-format
 msgid "Abundance: %1 %"
-msgstr "Procentuālā daļa: %1 %"
+msgstr "Izplatība: %1 %"
 
 #: src/isotopetable/isotopetabledialog.cpp:83
 #, kde-format
@@ -5497,12 +5488,12 @@ msgstr "Šī tabula parāda visus zināmos ķīmisko elementu izotopus."
 #: src/kalzium.cpp:169
 #, kde-format
 msgid "&Glossary..."
-msgstr "&Vārdnīca..."
+msgstr "&Glosārijs…"
 
 #: src/kalzium.cpp:174
 #, kde-format
 msgid "&R/S Phrases..."
-msgstr "&R/D frāzes:"
+msgstr "&R/S frāzes…"
 
 #: src/kalzium.cpp:179
 #, kde-format
@@ -5542,8 +5533,7 @@ msgctxt "WhatsThis Help"
 msgid ""
 "This will open a dialog with listings of symbols and numbers related to "
 "chemistry."
-msgstr ""
-"Šis atvērs lodziņu, kurā būs ar ķīmiju saistīto simbolu un skaitļu saraksti."
+msgstr "Atver dialoglodziņu ar ķīmijas simbolu un skaitļu sarakstiem."
 
 #: src/kalzium.cpp:207
 #, kde-format
@@ -5557,7 +5547,7 @@ msgctxt "WhatsThis Help"
 msgid ""
 "This will show or hide a sidebar with additional information and a set of "
 "tools."
-msgstr "Šis parādīs vai paslēps sānu joslu ar papildus informāciju un rīkiem."
+msgstr "Šis parādīs vai paslēps sānu joslu ar papildu informāciju un rīkiem."
 
 #: src/kalzium.cpp:217
 #, kde-format
@@ -5647,7 +5637,7 @@ msgstr "Atklāšanas datums"
 #: src/kalziumgradienttype.cpp:605 src/settings/settings_gradients.ui:109
 #, kde-format
 msgid "Electronaffinity"
-msgstr "Elektronu pievilkšanās spēja"
+msgstr "Elektronu afinitāte"
 
 #: src/kalziumgradienttype.cpp:661
 #, kde-format
@@ -5729,7 +5719,7 @@ msgstr "Sārmzemju metāls"
 #: src/kalziumschemetype.cpp:282 src/kalziumutils.cpp:160
 #, kde-format
 msgid "Rare Earth"
-msgstr "Retzemju"
+msgstr "Retzemju elements"
 
 #: src/kalziumschemetype.cpp:283 src/kalziumutils.cpp:158
 #, kde-format
@@ -5764,7 +5754,7 @@ msgstr "Cēlgāze"
 #: src/kalziumschemetype.cpp:289 src/kalziumutils.cpp:170
 #, kde-format
 msgid "Metalloid"
-msgstr "Elements ar metāla un nemetāla īpašībām"
+msgstr "Metaloīds"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tabGroups)
 #: src/kalziumschemetype.cpp:313 src/settings/settings_colors.ui:136
@@ -5984,7 +5974,7 @@ msgstr "Elementu periodiskā tabula"
 #: src/main.cpp:39
 #, kde-format
 msgid "(C) 2002-2016 Carsten Niehaus & the KDE Edu Developers"
-msgstr "(C) 2002—2016 Carsten Niehaus un „KDE Edu“ izstrādātāji"
+msgstr "(C) 2002–2016 Carsten Niehaus un „KDE Edu“ izstrādātāji"
 
 #: src/main.cpp:43
 #, kde-format
@@ -6000,7 +5990,7 @@ msgstr "Pino Toscano"
 #, kde-format
 msgid "Large code contributions; resident guru helping the other developers"
 msgstr ""
-"Sniedzis daudz koda; patstāvīgs palīgs, kurš palīdz citiem izstrādātājiem"
+"Liels koda ieguldījums; pastāvīgais guru, kas palīdz citiem izstrādātājiem"
 
 #: src/main.cpp:47
 #, kde-format
@@ -6033,7 +6023,7 @@ msgstr "Kashyap R Puranik"
 #, kde-format
 msgid "SoC on the calculator widget and a few smaller improvements"
 msgstr ""
-"„SoC“ ietvaros izstrādāja kalkulatora logdaļu, kā arī veica citus mazākus "
+"„SoC“ ietvaros izstrādāja kalkulatora logrīku, kā arī veica citus mazākus "
 "uzlabojumus"
 
 #: src/main.cpp:53
@@ -6044,7 +6034,7 @@ msgstr "Thomas Nagy"
 #: src/main.cpp:53
 #, kde-format
 msgid "EqChem, the equation solver"
-msgstr "„EqChem“ vienādojumu risinātājs"
+msgstr "„EqChem“ — vienādojumu izlīdzinātājs"
 
 #: src/main.cpp:55
 #, kde-format
@@ -6057,8 +6047,7 @@ msgid ""
 "Code cleaning, parser for the molecule weight calculator, and a lot of "
 "smaller improvements"
 msgstr ""
-"Koda tīrīšana, parsētājs molekulu svara kalkulatoram un daudz mazāku "
-"uzlabojumu"
+"Koda tīrīšana, parsētājs molekulmasas kalkulatoram un daudz mazāku uzlabojumu"
 
 #: src/main.cpp:57
 #, kde-format
@@ -6081,7 +6070,7 @@ msgid ""
 "Code and documentation contributions to the equation solver and molecular "
 "viewer"
 msgstr ""
-"Koda un dokumentācijas papildinājumi vienādojumu risinātājam un molekulu "
+"Koda un dokumentācijas papildinājumi vienādojumu izlīdzinātājam un molekulu "
 "skatītājam"
 
 #: src/main.cpp:61
@@ -6122,7 +6111,7 @@ msgstr "Lee Olson"
 #: src/main.cpp:67
 #, kde-format
 msgid "Several icons in the information dialog"
-msgstr "Vairākas ikonas informācijas lodziņā"
+msgstr "Vairākas ikonas informācijas dialoglodziņā"
 
 #: src/main.cpp:69
 #, kde-format
@@ -6152,7 +6141,7 @@ msgstr "Daniel Haas"
 #: src/main.cpp:73
 #, kde-format
 msgid "The design of the information dialog"
-msgstr "Informācijas dialoga dizains"
+msgstr "Informācijas dialoglodziņa dizains"
 
 #: src/main.cpp:75
 #, kde-format
@@ -6203,7 +6192,7 @@ msgstr "Etienne Rebetez"
 #: src/main.cpp:87
 #, kde-format
 msgid "Adding new sizable Periodic System"
-msgstr "Pievieno jaunu mērogojamu periodisko sistēmu"
+msgstr "Jaunas mērogojamas periodiskās sistēmas pievienošana"
 
 #: src/main.cpp:99
 #, kde-format
@@ -6231,7 +6220,7 @@ msgid ""
 "E.g. #Et#OH"
 msgstr ""
 "Ievadiet formulu \n"
-"augšējā logdaļā \n"
+"augšējā logrīkā \n"
 "un nospiediet „Aprēķināt“.\n"
 "Piemēram, #Et#OH"
 
@@ -6264,7 +6253,7 @@ msgstr "Simbols jau tiek izmantots"
 #: src/molcalcwidget.cpp:279
 #, kde-format
 msgid "Expansion is invalid, please specify a valid expansion"
-msgstr "Paplašinājums nav derīgs. Norādiet derīgu paplašinājumu"
+msgstr "Pilnā forma nav derīga. Norādiet derīgu pilno formu"
 
 #: src/molcalcwidget.cpp:292
 #, kde-format
@@ -6319,7 +6308,7 @@ msgstr "Aprēķināt"
 #: src/molcalcwidgetbase.ui:167
 #, kde-format
 msgid "Details"
-msgstr "Informācija"
+msgstr "Sīkāka informācija"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: src/molcalcwidgetbase.ui:175
@@ -6340,7 +6329,7 @@ msgid ""
 "This table previews the elemental composition of the molecule, i.e. the "
 "percentage of each element in the molecule."
 msgstr ""
-"Šī tabula parāda elementu sastāvu molekulā, piemēram, katra elementa "
+"Šī tabula parāda elementu sastāvu molekulā, t. i., katra elementa "
 "procentuālo daļu molekulā."
 
 #. i18n: ectx: property (text), widget (QTableWidget, table)
@@ -6433,13 +6422,13 @@ msgstr "Šajā lodziņā varat ievadīt aizstājvārda pilno formu, piemēram, C
 #: src/molcalcwidgetbase.ui:336
 #, kde-format
 msgid "Click to add the alias"
-msgstr "Lai pievienotu aizstājvārdu, spiediet te"
+msgstr "Noklikšķiniet, lai pievienotu aizstājvārdu"
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, alias)
 #: src/molcalcwidgetbase.ui:339
 #, kde-format
 msgid "Click to add the alias if it is valid."
-msgstr "Lai pievienotu aizstājvārdu, ja tas ir derīgs, spiediet te."
+msgstr "Noklikšķiniet, lai pievienotu aizstājvārdu, ja tas ir derīgs."
 
 #. i18n: ectx: property (text), widget (QPushButton, alias)
 #: src/molcalcwidgetbase.ui:342
@@ -6482,7 +6471,7 @@ msgstr "Lietotāja definēto aizstājvārdu saraksts."
 #, kde-format
 msgid "This is the list of aliases that you or some other user has added."
 msgstr ""
-"Šis ir to aizstājvārdu saraksts, kurus esat pievienojis jūs vai kāds cits "
+"Šis ir to aizstājvārdu saraksts, kurus pievienojāt jūs vai kāds cits "
 "lietotājs."
 
 #: src/orbitswidget.cpp:198
@@ -6643,7 +6632,7 @@ msgstr "Radioaktīvie elementi"
 #: src/plotsetupwidget.ui:330
 #, kde-format
 msgid "No Labels"
-msgstr "Bez etiķetes"
+msgstr "Bez etiķetēm"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, comboElementLabels)
 #: src/plotsetupwidget.ui:335
@@ -6672,7 +6661,7 @@ msgstr "n/p"
 #, kde-format
 msgctxt "@title:window"
 msgid "Risks/Security Phrases"
-msgstr "Iedarbība/drošība frāzes"
+msgstr "Riska/drošības frāzes"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/rsdialog.cpp:79 src/rswidget.ui:50
@@ -6688,7 +6677,7 @@ msgstr "S frāzes:"
 #: src/rsdialog.cpp:95
 #, kde-format
 msgid "You asked for no R/S-Phrases."
-msgstr "Jūs nevaicājāt pēc nevienas R/S frāzes."
+msgstr "Nav pieprasīta neviena R/S frāze."
 
 #: src/rsdialog.cpp:139
 #, kde-format
@@ -7738,7 +7727,7 @@ msgstr "Vismaz viena no norādītajām frāzēm ir nederīga."
 #: src/rswidget.ui:40
 #, kde-format
 msgid "S-Phrases: "
-msgstr "D frāzes: "
+msgstr "S frāzes: "
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, r_le)
 #: src/rswidget.ui:60
@@ -7770,14 +7759,14 @@ msgid ""
 "Enter the S-Phrases you want to read. Only \"-\" is allowed as a delimiter. "
 "The combinations with \"/\" are not yet implemented."
 msgstr ""
-"Ievadiet D frāzes, ko vēlaties lasīt. Kā atdalīšanas rakstzīme ir atļauta "
+"Ievadiet S frāzes, ko vēlaties lasīt. Kā atdalīšanas rakstzīme ir atļauta "
 "tikai „-“. Kombinācijas ar „/“ vēl nav ieviestas."
 
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, s_le)
 #: src/rswidget.ui:79
 #, kde-format
 msgid "Enter the S-Phrases you want to read"
-msgstr "Ievadiet D frāzes, ko vēlaties lasīt"
+msgstr "Ievadiet S frāzes, ko vēlaties lasīt"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, filterButton)
 #. i18n: ectx: property (whatsThis), widget (QPushButton, filterButton)
@@ -7936,7 +7925,7 @@ msgstr "Šķidrums:"
 #: src/settings/settings_colors.ui:382
 #, kde-format
 msgid "Vaporous:"
-msgstr "Gāzveida:"
+msgstr "Gāzveida viela:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2_2_2_2)
 #: src/settings/settings_colors.ui:428
@@ -7948,7 +7937,7 @@ msgstr "Sārmu metāli:"
 #: src/settings/settings_colors.ui:448
 #, kde-format
 msgid "Rare earth:"
-msgstr "Retzemju:"
+msgstr "Retzemju elementi:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel7_2)
 #: src/settings/settings_colors.ui:468
@@ -7990,7 +7979,7 @@ msgstr "Cēlgāzes:"
 #: src/settings/settings_colors.ui:588
 #, kde-format
 msgid "Metalloids:"
-msgstr "Elementi ar metālu un nemetālu īpašībām:"
+msgstr "Metaloīdi:"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tabNoColor)
 #: src/settings/settings_colors.ui:614
@@ -8065,7 +8054,7 @@ msgid ""
 "This page gives an overview of the spectrum of this element. Using the mouse "
 "you can zoom into the spectrum."
 msgstr ""
-"Šī lapa dod pārskatu par šī elementa spektru. Jūs varat pietuvināt spektru, "
+"Šī lapa dod pārskatu par šī elementa spektru. Jūs varat tuvināt spektru, "
 "izmantojot peli."
 
 #. i18n: ectx: property (whatsThis), widget (QWidget, SpectrumView)
@@ -8141,7 +8130,7 @@ msgstr "Tips:"
 #: src/spectrumview.ui:185
 #, kde-format
 msgid "Reset zoom"
-msgstr "Atstatīt tuvinājumu"
+msgstr "Atiestatīt tālummaiņu"
 
 #: src/spectrumviewimpl.cpp:23
 #, kde-format
@@ -8503,7 +8492,7 @@ msgid ""
 "located. No molecules can be viewed until this issue is resolved."
 msgstr ""
 "Nav ielādēts neviens rīks — visticamāk, nav atrasti „Avogadro“ spraudņi. "
-"Molekulu apskate nav iespējama līdz netiek atrisināta šī problēma."
+"Kamēr šī problēma nav atrisināta, molekulas nevar apskatīt."
 
 #: src/tools/moleculeview.cpp:132 src/tools/moleculeview.cpp:198
 #, kde-format
@@ -8546,7 +8535,7 @@ msgstr "%1 u"
 #: src/tools/moleculeview.cpp:281
 #, kde-format
 msgid "Failed to download molecule %1 to %2."
-msgstr "Neizdevās %1 molekulu ielādēt %2."
+msgstr "Neizdevās lejupielādēt molekulu %1 uz „%2“."
 
 #: src/tools/moleculeview.cpp:289
 #, kde-format
@@ -8611,8 +8600,8 @@ msgid ""
 "Click on 2 atoms to measure a distance, on 3 atoms to measure an angle, on 4 "
 "atoms to measure a dihedral angle."
 msgstr ""
-"Noklikšķiniet uz 2 atomiem, lai izmērītu attālumu, uz 3 atomiem — leņķi, uz "
-"4 atomiem, lai izmērītu telpisko leņķi."
+"Noklikšķiniet uz 2 atomiem, lai izmērītu attālumu, uz 3 atomiem — lai "
+"izmērītu leņķi, uz 4 atomiem — lai izmērītu divplakņu leņķi."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: src/tools/moleculeviewerwidget.ui:215
@@ -8662,7 +8651,7 @@ msgstr "Visas datnes"
 #: src/tools/obconverter.cpp:177
 #, kde-format
 msgid "You must select some files first."
-msgstr "Vispirms jāatlasa dažās datnes."
+msgstr "Vispirms jāatlasa dažas datnes."
 
 #: src/tools/obconverter.cpp:177
 #, kde-format
@@ -8728,9 +8717,9 @@ msgstr ""
 "</style></head><body style=\" font-family:'Sans Serif'; font-size:10pt; font-"
 "weight:400; font-style:normal; text-decoration:none;\">\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
-"right:0px; -qt-block-indent:0; text-indent:0px;\">Šeit redzat konvertējamās "
-"datnes. Izmantojiet pogas, lai sarakstam pievienotu vai no tā noņemtu datnes."
-"</p></body></html>"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Šeit redzamas "
+"pārveidojamās datnes. Izmantojiet pogas, lai sarakstam pievienotu vai no tā "
+"noņemtu datnes.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/tools/obconverterwidget.ui:120
@@ -8772,12 +8761,10 @@ msgstr "Pārveidot uz:"
 #~ msgstr "Marcus D. Hanwell"
 
 #, fuzzy
-#~| msgid "Load Molecule"
 #~ msgid "[molecule]"
 #~ msgstr "Ielādēt molekulu"
 
 #, fuzzy
-#~| msgid "Load Molecule"
 #~ msgid "molecule"
 #~ msgstr "Ielādēt molekulu"
 
@@ -9273,7 +9260,6 @@ msgstr "Pārveidot uz:"
 #~ msgstr "2. stils:"
 
 #, fuzzy
-#~| msgid "None"
 #~ msgctxt "No 2nd Style"
 #~ msgid "None"
 #~ msgstr "Neviens"
@@ -9291,7 +9277,6 @@ msgstr "Pārveidot uz:"
 #~ msgstr "Etiķetes:"
 
 #, fuzzy
-#~| msgid "None"
 #~ msgctxt "No element labels"
 #~ msgid "None"
 #~ msgstr "Neviens"
