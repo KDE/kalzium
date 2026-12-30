@@ -18,7 +18,7 @@ msgstr ""
 "Project-Id-Version: kdeedu-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:52+0000\n"
-"PO-Revision-Date: 2026-11-10 21:35+0300\n"
+"PO-Revision-Date: 2026-12-30 00:18+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -26,7 +26,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -65,7 +65,7 @@ msgstr "Belirtilen dosyaya kaydedilemiyor."
 #: data/knowledge.xml:4 src/kalziumgradienttype.cpp:437
 #, kde-format
 msgid "State of matter"
-msgstr "Maddenin Durumu"
+msgstr "Maddenin Hâli"
 
 #: data/knowledge.xml:5
 #, kde-format
@@ -173,7 +173,7 @@ msgid ""
 "Separation of a solid matter from a liquid matter or gaseous matter with a "
 "filter (porous separation wall)."
 msgstr ""
-"Katı bir maddenin sıvı veya gaz halindeki bir maddeden bir süzgeç (gözenekli "
+"Katı bir maddenin sıvı veya gaz hâlindeki bir maddeden bir süzgeç (gözenekli "
 "ayırma duvarı) ile ayrılması."
 
 #: data/knowledge.xml:43
@@ -238,7 +238,7 @@ msgid ""
 "Separation of solid, crystalline matter from a solution, or the liquid or "
 "gaseous phases."
 msgstr ""
-"Katı, kristalli maddenin bir çözeltiden veya sıvı veya gaz halindeki "
+"Katı, kristalli maddenin bir çözeltiden veya sıvı veya gaz hâlindeki "
 "fazlardan ayrılması."
 
 #: data/knowledge.xml:62
@@ -1768,7 +1768,7 @@ msgstr "Latince “alumen” sözcüğünden gelir."
 #: element_tiny.xml:29
 #, kde-format
 msgid "Silicon"
-msgstr "Silikon"
+msgstr "Silisyum"
 
 #: element_tiny.xml:30
 #, kde-format
@@ -1791,7 +1791,7 @@ msgstr ""
 #: element_tiny.xml:33
 #, kde-format
 msgid "Sulfur"
-msgstr "Sülfür"
+msgstr "Kükürt"
 
 #: element_tiny.xml:34
 #, kde-format
@@ -2243,7 +2243,7 @@ msgstr "Yunanca “menekşe” anlamına gelen “ioeides” sözcüğünden gel
 #: element_tiny.xml:109
 #, kde-format
 msgid "Xenon"
-msgstr "Zenon"
+msgstr "Ksenon"
 
 #: element_tiny.xml:110
 #, kde-format
@@ -2566,7 +2566,7 @@ msgstr ""
 #: element_tiny.xml:161
 #, kde-format
 msgid "Mercury"
-msgstr "Civa"
+msgstr "Cıva"
 
 #: element_tiny.xml:162
 #, kde-format
@@ -3101,7 +3101,7 @@ msgstr "Giriş"
 #: src/calculator/settings_calc.ui:39
 #, kde-format
 msgid "Nuclear Calculator"
-msgstr "Çekirdek Hesap Makinesi"
+msgstr "Nükleer Hesap Makinesi"
 
 #. i18n: ectx: property (text), item, widget (QTreeWidget, tree)
 #. i18n: ectx: attribute (title), widget (QWidget, gas)
@@ -3123,7 +3123,7 @@ msgstr "Derişim Hesap Makinesi"
 #: src/calculator/calculator.cpp:110 src/calculator/calculator.ui:61
 #, kde-format
 msgid "Molecular mass Calculator"
-msgstr "Moleküler Hesap Makinesi"
+msgstr "Molekül Kütlesi Hesap Makinesi"
 
 #. i18n: ectx: property (text), item, widget (QTreeWidget, tree)
 #: src/calculator/calculator.cpp:112 src/calculator/calculator.ui:81
@@ -4643,7 +4643,7 @@ msgstr "Y ekseni:"
 #: src/calculator/titrationCalculator.ui:247
 #, kde-format
 msgid "Draw Plot"
-msgstr "Çizi Çiz"
+msgstr "Grafiği Çiz"
 
 #. i18n: ectx: property (text), widget (QLabel, label_8)
 #: src/calculator/titrationCalculator.ui:254
@@ -5694,7 +5694,7 @@ msgstr "Yok"
 #: src/kalziumgradienttype.cpp:215
 #, kde-format
 msgid "Van Der Waals"
-msgstr "Van Der Waals"
+msgstr "Van der Waals"
 
 #: src/kalziumgradienttype.cpp:284
 #, kde-format
@@ -5709,7 +5709,7 @@ msgstr "Elektronegatiflik (Pauling)"
 #: src/kalziumgradienttype.cpp:549
 #, kde-format
 msgid "Discovery date"
-msgstr "Keşfedilme tarihi"
+msgstr "Keşif Tarihi"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_LogarithmicElectronaffinityGradient)
 #: src/kalziumgradienttype.cpp:605 src/settings/settings_gradients.ui:109
@@ -6563,7 +6563,7 @@ msgstr "Bilinmeyen Elektron Dağılımı"
 #: src/plotsetupwidget.ui:35
 #, kde-format
 msgid "Swap"
-msgstr "Değiştir"
+msgstr "Yer Değiştir"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, swapXYAxis)
 #: src/plotsetupwidget.ui:41
@@ -7988,7 +7988,7 @@ msgstr "8. grup:"
 #: src/settings/settings_colors.ui:322
 #, kde-format
 msgid "State of Matter"
-msgstr "Maddenin Hali"
+msgstr "Maddenin Hâli"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #: src/settings/settings_colors.ui:342
@@ -8654,7 +8654,7 @@ msgstr ""
 #: src/tools/moleculeviewerwidget.ui:136
 #, kde-format
 msgid "Edit"
-msgstr "Düzen"
+msgstr "Düzenle"
 
 #. i18n: ectx: property (text), widget (QPushButton, optimizeButton)
 #: src/tools/moleculeviewerwidget.ui:144
@@ -8672,7 +8672,7 @@ msgstr "Çizimi Temizle"
 #: src/tools/moleculeviewerwidget.ui:174
 #, kde-format
 msgid "Measure"
-msgstr "Ölçü"
+msgstr "Ölç"
 
 #. i18n: ectx: property (text), widget (QLabel, label_10)
 #: src/tools/moleculeviewerwidget.ui:186
