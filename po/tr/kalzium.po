@@ -18,7 +18,7 @@ msgstr ""
 "Project-Id-Version: kdeedu-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:10+0000\n"
-"PO-Revision-Date: 2026-12-30 00:18+0300\n"
+"PO-Revision-Date: 2026-12-30 15:37+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -8375,7 +8375,7 @@ msgstr "Sayılar"
 #: src/tablesdialog.cpp:137
 #, kde-format
 msgid "Numeric Prefixes and Roman Numerals"
-msgstr "Sayısal Önekler ve Roma Sayıları"
+msgstr "Sayısal Ön Ekler ve Roma Sayıları"
 
 #: src/tablesdialog.cpp:147
 #, kde-format
@@ -8386,7 +8386,7 @@ msgstr "Numara"
 #, kde-format
 msgctxt "For example 'Mono' for 1 and 'Tri' for 3"
 msgid "Prefix"
-msgstr "Önek"
+msgstr "Ön Ek"
 
 #: src/tablesdialog.cpp:147
 #, kde-format
