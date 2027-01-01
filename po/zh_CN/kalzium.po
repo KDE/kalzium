@@ -716,6 +716,10 @@ msgid ""
 "airing cupboard. The term watchglass is derived from the former pocket "
 "watches’ protection glass which was often domed."
 msgstr ""
+"表面皿是直径约 5–10 厘米的圆形玻璃片，用于各种实验技术。其边缘向上弯曲，可盛"
+"放少量液体以使其蒸发。使用本生灯加热表面皿可加速蒸发过程。表面皿也可用于覆盖"
+"培养皿或烧杯，还适用于称量少量物质或在通风柜中将其干燥。“表面皿”一词源于早期"
+"怀表的保护玻璃，其通常为圆顶状。"
 
 #: data/tools.xml:10
 #, kde-format
@@ -735,6 +739,11 @@ msgid ""
 "dehumidifies its environment by absorbing water vapor. The dry atmosphere "
 "then takes up water from the sample."
 msgstr ""
+"干燥器通常由玻璃制成，用于干燥化学物质，即去除样品中的水分或液体。它是一个带"
+"有平面磨砂盖的玻璃碗，可确保碗内密封。干燥器的下半部分通常装有干燥剂，如氯化"
+"钙、硅胶、磷酸酐（五氧化二磷）或硫酸。待干燥的样品放置在干燥剂上方的塑料或陶"
+"瓷多孔隔板（半透明托盘）上。干燥剂具有吸湿性，这意味着它可以通过吸收水蒸气来"
+"降低环境湿度。干燥的空气随后会吸收样品中的水分。"
 
 #: data/tools.xml:15
 #, kde-format
@@ -768,6 +777,12 @@ msgid ""
 "is an application of the hydrodynamic paradox (objects close to drifting "
 "fluids are aspirated instead of being pushed away)."
 msgstr ""
+"水喷射泵有两个进水管和一个出水管，其原理结构是由内外两层管道组成。在进水口"
+"处，高压水流从喷嘴射入稍大一些的管道中。这股水流会将第二个进水口处的空气或流"
+"体带走。\n"
+"\t\t<br>\n"
+"\t\t这是由流动流体中的负压引起的，因此它是流体动力学悖论（伯努利原理）的一个"
+"应用（靠近流动流体的物体会被吸入，而不是被推开）。"
 
 #: data/tools.xml:27
 #, kde-format
@@ -782,6 +797,8 @@ msgid ""
 "synthesis to determine the sample’s purity or to audit whether the synthesis "
 "was successful."
 msgstr ""
+"折射仪用于测定光学介质的折射率。如果已知某种化学物质的折射率，便可在合成反应"
+"后利用它来测定样品的纯度，或检验合成是否成功。"
 
 #: data/tools.xml:32
 #, kde-format
@@ -795,11 +812,13 @@ msgid ""
 "homogenize a mixture of powders by grinding. A club-shaped tool called "
 "“pestle” is used to crush solids into fine powder."
 msgstr ""
+"研钵用于手动研磨固体。它也可以通过研磨来使粉末混合物均匀化。一种称为“研杵”的"
+"棒状工具用于将固体压碎成细粉。"
 
 #: data/tools.xml:37
 #, kde-format
 msgid "Heating Plate"
-msgstr ""
+msgstr "加热板"
 
 #: data/tools.xml:38
 #, kde-format
@@ -808,6 +827,8 @@ msgid ""
 "generate a magnetic field in order to stir fluids with a magnetic stirrer. "
 "This homogenizes the fluid in terms of temperature and composition."
 msgstr ""
+"加热板用于加热烧瓶和其他容器。有些加热板可以产生磁场，以便用磁力搅拌器搅拌液"
+"体。这可以使液体在温度和成分上达到均匀。"
 
 #: data/tools.xml:42
 #, kde-format
@@ -821,6 +842,8 @@ msgid ""
 "a special soft and lightweight bark with good insulating qualities to "
 "protect fragile instruments."
 msgstr ""
+"圆底烧瓶等大型容器通常放置在软木环上。软木是一种特殊的柔软、轻质且隔热性能良"
+"好的树皮，用于保护易碎的仪器。"
 
 #: data/tools.xml:47
 #, kde-format
@@ -876,6 +899,10 @@ msgid ""
 "homogenized quickly. It is the opposite of a centrifuge, which is used to "
 "separate fluids."
 msgstr ""
+"涡旋振荡器用于使实验室中的试剂均匀混合。将含有待混合液体的容器放置在平台上。"
+"平台通过旋转振荡进行摇晃，转速最高可达 3000 转/分钟（RPM），此时接触传感器会"
+"被激活。通过这种方式，可以迅速混合极小体积的液体。它与用于分离液体的离心机正"
+"好相反。"
 
 #: data/tools.xml:67
 #, kde-format
@@ -889,6 +916,8 @@ msgid ""
 "usually filled with water, salt, acid, or other commonly used fluids. They "
 "make it easy to apply the fluid if a precisely measured amount is not needed."
 msgstr ""
+"这些瓶子用途广泛。在大多数实验室中，它们通常装有水、盐溶液、酸或其他常用液"
+"体。在不需要精确计量的情况下，使用它们可以方便地取用液体。"
 
 #: data/tools.xml:72
 #, kde-format
@@ -923,6 +952,8 @@ msgid ""
 "condenses and runs back into the original fluid. Usually, it is put on a "
 "round-bottom flask or several neck flasks."
 msgstr ""
+"回流冷凝器用于对液体进行回流处理：加热产生的蒸汽在回流冷凝器上被收集。液体被"
+"冷却直至冷凝，并流回原液体中。通常，它被安装在圆底烧瓶或多颈烧瓶上。"
 
 #: data/tools.xml:82
 #, kde-format
@@ -936,6 +967,8 @@ msgid ""
 "produces a negative pressure, causing fluid to flow into the pipette; "
 "squeezing the bulb again causes the fluid to flow out of the pipette."
 msgstr ""
+"吸耳球用于为移液管充液。挤压然后松开吸耳球会产生负压，使液体流入移液管；再次"
+"挤压吸耳球则使液体从移液管中流出。"
 
 #: data/tools.xml:87
 #, kde-format
@@ -949,6 +982,8 @@ msgid ""
 "many different types of tubes. For example, some have connectors, some have "
 "etched markings for measurements, and some are hardened for durability."
 msgstr ""
+"试管可用于进行小型反应或实验。试管有许多不同的类型。例如，有些带有连接口，有"
+"些带有用于测量的蚀刻刻度，还有些经过硬化处理以提高耐用性。"
 
 #: data/tools.xml:92
 #, kde-format
@@ -963,11 +998,13 @@ msgid ""
 "special type of plastic that provides protection from mechanical impacts and "
 "chemical substances."
 msgstr ""
+"大多数实验室都要求佩戴护目镜。如果没有护目镜，接触大多数化学物质将过于危险。"
+"通常，镜片由一种特殊的塑料制成，可提供防机械冲击和防化学物质的保护。"
 
 #: data/tools.xml:97
 #, kde-format
 msgid "Round-Bottom Flask"
-msgstr ""
+msgstr "圆底烧瓶"
 
 #: data/tools.xml:98
 #, kde-format
@@ -976,6 +1013,8 @@ msgid ""
 "other items, as the frosting on the neck shows. With cork rings, they can be "
 "placed on a table."
 msgstr ""
+"圆底烧瓶用于多种化学反应。正如瓶颈上的磨砂处理所示，有些烧瓶可与其他仪器连"
+"接。借助软木环，它们可以平稳地放置在桌面上。"
 
 #: data/tools.xml:102
 #, kde-format
@@ -1001,6 +1040,8 @@ msgid ""
 "drying tube can be used. Drying tubes contain a hygroscopic chemical that "
 "absorbs water from the atmosphere."
 msgstr ""
+"某些反应需要保持无水环境：为此，可以使用干燥管。干燥管内装有吸湿性化学物质，"
+"可吸收大气中的水分。"
 
 #: data/tools.xml:112
 #, kde-format
@@ -1015,6 +1056,8 @@ msgid ""
 "injuries like burns or chemical exposure. Typically, test tube holders are "
 "used to hold test tubes over open flames."
 msgstr ""
+"试管夹便于夹持试管。使用试管夹可以使手与试管之间保持安全距离，防止烫伤或接触"
+"化学品等伤害。通常，试管夹用于在明火上方夹持试管。"
 
 #: data/tools.xml:117
 #, kde-format
@@ -1028,6 +1071,8 @@ msgid ""
 "height and small diameter, it is also effective at separating solids "
 "suspended in liquid matter by decanting."
 msgstr ""
+"量筒可用于测量液体的体积。由于其高度较高且直径较小，它也非常适合通过倾析法分"
+"离悬浮在液体中的固体。"
 
 #: data/tools.xml:122
 #, kde-format
@@ -1086,6 +1131,9 @@ msgid ""
 "a temperature of 20 °C and for time of outflow (signified by “Ex.”). If "
 "needed, times of outflow are indicated on the pipettes."
 msgstr ""
+"移液管用于在实验室中引入少量液体。移液管带有体积刻度，通常配合吸耳球作为液体"
+"的滴加工具使用。这两种移液管均针对 20 °C 的液体和流出时间（以“Ex.”标示）进行"
+"校准。如有需要，移液管上会标示出流出时间。"
 
 #: data/tools.xml:142
 #, kde-format
@@ -1111,6 +1159,16 @@ msgid ""
 "platform. A round-bottom flask, by contrast, must be placed on a cork ring "
 "on the stirring platform.\n"
 msgstr ""
+"锥形瓶（Erlenmeyer flask）以化学家埃米尔·费尔德林·艾兰美亚（Emil Erlenmeyer，"
+"1825–1909）的名字命名，它与烧杯的不同之处在于其具有倒圆锥形的底部和圆柱形的瓶"
+"颈。实验室中使用的锥形瓶有多种类型：包括细颈和广口（粗颈）两种。根据具体用"
+"途，瓶颈处可能带有精密磨砂处理，以便与其他容器良好连接。\n"
+"\t\t<br>\n"
+"\t\t细颈设计降低了液体溢出的风险，尤其是在加热沸腾或进行剧烈振荡反应时。\n"
+"\t\t<br>\n"
+"\t\t锥形瓶非常适合用于混合液体，或通过搅拌、摇晃来加速反应。它特别适用于磁力"
+"搅拌器，因为可以直接放置在搅拌盘上。相比之下，圆底烧瓶则必须放置在搅拌盘上的"
+"软木环上。\n"
 
 #: data/tools.xml:153
 #, kde-format
@@ -1125,11 +1183,13 @@ msgid ""
 "time. Due to the high sound frequency, the vapor locks peel away and ascend "
 "out of the liquid. This procedure is called out-gassing."
 msgstr ""
+"对于某些化学反应，溶剂必须不含气体。为此，可将反应容器放入超声波清洗槽中一段"
+"时间。由于高频声波的作用，气泡锁会脱离并浮出液面。这一过程称为脱气。"
 
 #: data/tools.xml:158
 #, kde-format
 msgid "Scale"
-msgstr ""
+msgstr "天平"
 
 #: data/tools.xml:159
 #, kde-format
@@ -1139,11 +1199,14 @@ msgid ""
 "such, they stand on granite blocks to avoid vibrations and are protected "
 "against changes in airflow by a dome."
 msgstr ""
+"在实验室中，试剂的量通常需要非常精确地称量。高精度天平可以称量低至万分之一克"
+"的质量。因此，它们通常放置在花岗岩台面上以避免振动，并由防风罩保护以防止气流"
+"变化的影响。"
 
 #: data/tools.xml:163
 #, kde-format
 msgid "Distillation Bridge"
-msgstr ""
+msgstr "蒸馏桥"
 
 #: data/tools.xml:164
 #, kde-format
@@ -1156,11 +1219,15 @@ msgid ""
 "Also, there is often a thermometer for controlling the temperature of the "
 "distillation bridge."
 msgstr ""
+"分离混合物的一种方法是使用蒸馏。在这种装置中，蒸馏桥充当两个容器之间的导管。"
+"一个容器装有待分离的混合物，通过加热产生气体，气体通过蒸馏桥导出。在蒸馏桥的"
+"末端，气相被冷凝并滴入圆底烧瓶中。通常，蒸馏桥通过回流进行冷却。此外，通常还"
+"配有温度计以控制蒸馏桥的温度。"
 
 #: data/tools.xml:168
 #, kde-format
 msgid "Gas Syringe"
-msgstr ""
+msgstr "气体注射器"
 
 #: data/tools.xml:169
 #, kde-format
@@ -1170,6 +1237,8 @@ msgid ""
 "is a closed system, the plunger moves outwards. This can be used to measure "
 "the volume of a reaction."
 msgstr ""
+"气体注射器由两部分组成：玻璃管和活塞，两者通常均由玻璃制成。气体流入玻璃管"
+"中，由于注射器是一个封闭系统，活塞会向外移动。这可用于测量反应的体积。"
 
 #: data/tools.xml:173
 #, kde-format
@@ -1185,6 +1254,9 @@ msgid ""
 "all four caps contain a specific liquid, depending on the boiling point of "
 "the liquid distilled."
 msgstr ""
+"首先，将四个小盖放置在分离烧杯的四个末端。然后，在蒸馏过程中，当达到特定温度"
+"后，将烧杯旋转60度。这样，在蒸馏结束时，根据蒸馏液体的沸点，四个小盖中各含有"
+"一种特定的液体。"
 
 #: data/tools.xml:178
 #, kde-format
@@ -1198,11 +1270,13 @@ msgid ""
 "type of burner has specific uses, and they vary in peak temperature and "
 "overall heating capacity."
 msgstr ""
+"燃烧器有多种类型；此图展示的是泰克卢燃烧器。每种类型的燃烧器都有特定的用途，"
+"它们的峰值温度和整体加热能力也各不相同。"
 
 #: data/tools.xml:183
 #, kde-format
 msgid "Fume Hood"
-msgstr ""
+msgstr "通风橱"
 
 #: data/tools.xml:184
 #, kde-format
@@ -1210,6 +1284,7 @@ msgid ""
 "Fume hoods are used to filter out gases from chemical reactions. The air, "
 "once cleaned, is pumped outside of the building."
 msgstr ""
+"通风橱用于过滤化学反应产生的气体。空气经过净化后，会被排放到建筑物外部。"
 
 #: data/tools.xml:188
 #, kde-format
@@ -1257,6 +1332,9 @@ msgid ""
 "measure is needed, a glass electrode can be used, which works by measuring "
 "the conductivity of the solution."
 msgstr ""
+"测量溶液 pH 值有多种方法，其中之一是使用指示纸。指示纸会根据所接触溶液的 pH "
+"值改变颜色，通过与比色卡对比，可以获得相当准确的溶液 pH 值。如果需要更精确的"
+"测量，可以使用玻璃电极，它通过测量溶液的电导率来工作。"
 
 #: data/tools.xml:203
 #, kde-format
@@ -1332,11 +1410,14 @@ msgid ""
 "thermal insulation. As such, they are useful for keeping liquids cool or "
 "warm. One well-known example of a Dewar vessel is a Thermos flask."
 msgstr ""
+"杜瓦瓶（或杜瓦烧瓶）以物理学家詹姆斯·杜瓦爵士（1842–1923）的名字命名，是一种"
+"双层真空瓶，旨在提供良好的隔热效果。因此，它们非常适合用于保持液体的低温或高"
+"温。杜瓦瓶的一个著名例子就是保温瓶。"
 
 #: data/tools.xml:228
 #, kde-format
 msgid "High-Performance Liquid Chromatography (HPLC)"
-msgstr ""
+msgstr "高效液相色谱法（HPLC）"
 
 #: data/tools.xml:229
 #, kde-format
@@ -1348,11 +1429,15 @@ msgid ""
 "speeds and exit separately. This makes HPLC useful for analyzing complex "
 "mixtures and checking purity in chemistry, biology, and pharmaceuticals."
 msgstr ""
+"高效液相色谱法（HPLC）用于分离、鉴定和测量液体混合物中的各组分。溶解在溶剂中"
+"的样品在高压下被泵入紧密填充的色谱柱中。由于不同物质与色谱柱材料的相互作用不"
+"同，它们在柱内的移动速度也不同，从而分别流出。这使得高效液相色谱法在化学、生"
+"物学和制药领域分析复杂混合物和检查纯度方面非常有用。"
 
 #: data/tools.xml:233
 #, kde-format
 msgid "Evaporating Dish"
-msgstr ""
+msgstr "蒸发皿"
 
 #: data/tools.xml:234
 #, kde-format
@@ -1364,6 +1449,9 @@ msgid ""
 "solvents, drying precipitates, or carrying out small-scale heating "
 "experiments."
 msgstr ""
+"蒸发皿是一种由烧结黏土制成的小型耐热器皿，在实验室中用于加热、蒸发、干燥或收"
+"集物质。由于其耐高温性能良好，可以直接放置在火焰上方或加热板上。蒸发皿通常用"
+"于蒸发溶剂、干燥沉淀物或进行小规模的加热实验。"
 
 #. i18n: tag label attribute value
 #: element_tiny.xml:2
@@ -2703,6 +2791,8 @@ msgid ""
 "for Nuclear Research that was a co-discoverer of this element. Historically "
 "known as eka-bismuth."
 msgstr ""
+"以俄罗斯莫斯科地区命名，该地区是联合核子研究所的所在地，该研究所是此元素的共"
+"同发现者。历史上曾被称为类铋。"
 
 #. i18n: tag label attribute value
 #: element_tiny.xml:233
@@ -2745,6 +2835,8 @@ msgid ""
 "Named in honor of Professor Yuri Oganessian's trans-actinide element "
 "research. Historically known as eka-radon, eka-emanation before 1960."
 msgstr ""
+"为表彰尤里·奥加涅相教授在超锕系元素研究方面的贡献而命名。历史上曾被称为类氡，"
+"在 1960 年以前被称为类射气。"
 
 #: libscience/psetables.cpp:152
 #, kde-format
@@ -2894,6 +2986,24 @@ msgid ""
 "equations and see how the concentration of a species changes in function of "
 "another one.</li></ul>"
 msgstr ""
+"<big>欢迎使用 Kalzium 计算器！<br /></big>\n"
+"<p>此计算器包含多种用于执行不同计算任务的计算器。</p>\n"
+"<p>您可以在 Kalzium 中找到以下计算器：</p>\n"
+"<ul><li><b>分子质量计算器<br /></b>此计算器可帮助您计算不同分子的分子质量。"
+"<br />您可以指定分子名称的简写形式，并添加更多此类别名。</li>\n"
+"<li><b>浓度计算器<br /></b>您可以计算以下物理量：</li>\n"
+"<ul type=\"circle\"><li>物质的量</li>\n"
+"<li>溶剂体积</li>\n"
+"<li>物质浓度</li></ul>\n"
+"<p>您可以从各种单位中进行选择，并使用不同的方法来指定物理量。</p>\n"
+"<li><b>核计算器<br /></b>此计算器利用 Kalzium 中提供的核数据，预测材料经过一"
+"段时间后的预期质量。</li>\n"
+"<li><b>气体计算器<br /></b>此计算器可计算各种理想气体和非理想气体的温度、压"
+"力、体积、气体物质的量等值。</li>\n"
+"<li><b>方程式配平器<br /></b>此计算器可配平化学方程式。</li>\n"
+"<li><b>滴定计算器<br /></b>此计算器尝试通过双曲正切函数最佳拟合，找出 pH 计滴"
+"定曲线的等当点。您还可以让它求解平衡方程组，并查看一种物质的浓度如何随另一种"
+"物质的变化而变化。</li></ul>"
 
 #: src/calculator/concCalculator.cpp:892
 #, kde-format
